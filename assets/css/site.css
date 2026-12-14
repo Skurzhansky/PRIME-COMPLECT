@@ -27,6 +27,7 @@ body {
   font-family: "Playfair Display", Georgia, serif;
   font-size: 16px;
   line-height: 1.55;
+  font-feature-settings: "lnum" 1;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -481,6 +482,7 @@ p { margin: 0; }
   color: var(--gold);
   line-height: 1.1;
   margin-bottom: 0.35rem;
+  font-feature-settings: "lnum" 1;
 }
 .bstat-cap { font-size: 0.85rem; color: var(--muted); }
 
