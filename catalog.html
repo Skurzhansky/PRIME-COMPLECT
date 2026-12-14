@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог премиальной мебели — Prime Complect</title>
+<meta name="description" content="Каталог Prime Complect: диваны и кресла, кровати, шкафы, столы и стулья, освещение, ванная, кухни и мебель для бизнеса из Италии.">
+<link rel="icon" type="image/png" href="assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Prime Complect">
+      <img class="brand-mark" src="assets/mark.png" alt="" width="45" height="47">
+      <span class="brand-name">Prime&nbsp;Complect</span>
+    </a>
+    <nav class="headnav" aria-label="Основная навигация">
+      <a href="catalog.html" data-i18n="nav.catalog" aria-current="page">Каталог</a>
+      <a href="index.html#services" data-i18n="nav.services">Услуги</a>
+      <a href="services/investicii.html" data-i18n="nav.invest">Инвестиции</a>
+      <a href="index.html#brand" data-i18n="nav.brand">О бренде</a>
+      <a href="index.html#process" data-i18n="nav.terms">Условия работы</a>
+      <a href="index.html#faq" data-i18n="nav.faq">Вопросы</a>
+    </nav>
+    <div class="headside">
+      <a class="headlink" href="cabinet.html#favs" data-i18n="nav.favs">Избранное</a>
+      <a class="headlink" href="cabinet.html#msgs" data-i18n="nav.msgs">Сообщения</a>
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="btn btn-small" href="cabinet.html" data-i18n="nav.login">Войти</a>
+      <button class="burger" id="burger" type="button" aria-label="Меню"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="ct">
+    <nav class="ct-crumbs" aria-label="Хлебные крошки">
+      <a href="index.html" data-i18n="ct.home">Главная</a><span>/</span><span data-i18n="nav.catalog">Каталог</span>
+    </nav>
+
+    <div class="ct-layout">
+      <aside class="ct-aside" id="ctAside" aria-label="Категории"></aside>
+
+      <div class="ct-main">
+        <div class="ct-head">
+          <div>
+            <h1 class="ct-title" id="ctTitle">Каталог</h1>
+            <p class="ct-count" id="ctCount"></p>
+          </div>
+          <label class="ct-sort">
+            <span class="ct-sort-label" data-i18n="ct.sort">Сортировать</span>
+            <select id="ctSort">
+              <option value="pop" data-i18n="ct.sort-pop">По популярности</option>
+              <option value="cheap" data-i18n="ct.sort-cheap">Подешевле</option>
+              <option value="exp" data-i18n="ct.sort-exp">Подороже</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="ct-chips" id="ctChips"></div>
+
+        <div class="pgrid" id="ctGrid"></div>
+
+        <div class="ct-faq" id="ctFaq">
+          <h2 class="ct-faq-h" data-i18n="ct.faq-h">Часто задаваемые вопросы</h2>
+          <details class="ct-faq-i">
+            <summary data-i18n="ct.faq1q">Можно ли изменить размеры и отделку товара?</summary>
+            <p data-i18n="ct.faq1a">Да — большинство моделей доступны в нестандартных размерах и любой отделке из фабричной библиотеки тканей и материалов.</p>
+          </details>
+          <details class="ct-faq-i">
+            <summary data-i18n="ct.faq2q">Что входит в указанную цену?</summary>
+            <p data-i18n="ct.faq2a">Цена фабрики в базовой конфигурации. Доставку, таможню и сборку считаем в смете отдельно — прозрачно и до договора.</p>
+          </details>
+          <details class="ct-faq-i">
+            <summary data-i18n="ct.faq3q">Сколько ждать заказ?</summary>
+            <p data-i18n="ct.faq3a">Производство занимает около месяца, доставка контейнером — 3–4 недели. Менеджер сообщит точные сроки по спецификации.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <p class="foot-line" data-i18n="foot.line">© Prime Complect — дилерская комплектация интерьеров</p>
+</footer>
+
+<div class="fab" id="fab">
+  <div class="fab-panel" id="fabPanel" hidden>
+    <p class="fab-title" data-i18n="fab.title">Ответим в течение рабочего дня</p>
+    <a class="fab-link" href="#contact" data-fab-contact>Telegram</a>
+    <a class="fab-link" href="#contact" data-fab-contact>WhatsApp</a>
+    <a class="fab-link" href="#contact" data-fab-contact>Max</a>
+    <a class="fab-link fab-form" href="index.html#contact" data-i18n="fab.form">Оставить заявку</a>
+  </div>
+  <button class="fab-btn" id="fabBtn" type="button" aria-expanded="false" aria-controls="fabPanel">
+    <svg class="fab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6.5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H9.4L5 20v-3.2A3 3 0 0 1 4 14.2z"/><line x1="8" y1="9.5" x2="16" y2="9.5"/><line x1="8" y1="13" x2="13.5" y2="13"/></svg>
+    <span data-i18n="fab.label">Написать нам</span>
+  </button>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/catalog.js"></script>
+</body>
+</html>

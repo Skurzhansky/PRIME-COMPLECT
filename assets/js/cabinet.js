@@ -106,6 +106,29 @@
     el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 
+  /* ---------- favourites (live, from catalogue hearts) ---------- */
+  const favList = document.getElementById('favList');
+  const favEmpty = document.getElementById('favEmpty');
+  function renderFavs() {
+    if (!favList || !window.PC_PRODUCTS) return;
+    let ids = [];
+    try { ids = JSON.parse(localStorage.getItem('pc-favs')) || []; } catch (e) {}
+    const items = window.PC_PRODUCTS.filter(p => ids.includes(p.id));
+    const fmt = new Intl.NumberFormat('ru-RU');
+    const en = PC.lang === 'en';
+    favList.innerHTML = items.map(p => {
+      const name = en ? p.en : p.ru;
+      const cat = window.PC_CATS.find(c => c.id === p.cat);
+      const catN = cat ? (en ? cat.en : cat.ru) : '';
+      return `<a class="fav" href="product.html?id=${p.id}">
+        <p class="fav-name">${name}</p>
+        <p class="fav-meta">${catN} · от ${fmt.format(p.price)} ₽</p>
+      </a>`;
+    }).join('');
+    if (favEmpty) favEmpty.hidden = items.length > 0;
+  }
+  renderFavs();
+
   /* ---------- restore ---------- */
   const saved = sessionStorage.getItem('pc-user');
   if (saved) {

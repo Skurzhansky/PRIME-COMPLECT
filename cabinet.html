@@ -113,14 +113,9 @@
   <section class="cab-panel" id="panel-favs" role="tabpanel" aria-labelledby="tab-favs" hidden>
     <h1 class="cab-title" data-i18n="fav.title">Избранное</h1>
     <p class="cab-sub" data-i18n="fav.sub">Позиции, которые вы сохранили из каталога.</p>
-    <div class="favgrid">
-      <div class="fav"><p class="fav-name">Диван Impero 240</p><p class="fav-meta">Salone · бархат Комо</p></div>
-      <div class="fav"><p class="fav-name">Стол Pranzo 280</p><p class="fav-meta">Sala da Pranzo · мрамор Carrara</p></div>
-      <div class="fav"><p class="fav-name">Кресло Doge</p><p class="fav-meta">Ufficio · кожа, латунь</p></div>
-      <div class="fav"><p class="fav-name">Бра Laguna</p><p class="fav-meta">Luce · стекло Murano</p></div>
-      <div class="fav"><p class="fav-name">Консоль Rialto</p><p class="fav-meta">Salone · орех Canaletto</p></div>
-      <div class="fav"><p class="fav-name">Библиотека Scribe</p><p class="fav-meta">Ufficio · шпон эбено</p></div>
-    </div>
+    <div class="favgrid" id="favList"></div>
+    <p class="cab-sub" id="favEmpty" hidden data-i18n="fav.empty">Пока пусто — отмечайте товары сердечком в каталоге.</p>
+    <a class="btn btn-small" href="catalog.html" data-i18n="nav.catalog" style="margin-top:1rem;display:inline-block">Каталог</a>
   </section>
 
   <section class="cab-panel" id="panel-msgs" role="tabpanel" aria-labelledby="tab-msgs" hidden>
@@ -152,6 +147,7 @@
 </main>
 
 <script src="assets/js/i18n.js"></script>
+<script src="assets/js/products.js"></script>
 <script src="assets/js/cabinet.js"></script>
 </body>
 </html>
