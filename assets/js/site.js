@@ -53,3 +53,22 @@
     });
   }
 })();
+
+/* ---------- floating contact widget ---------- */
+(function () {
+  const btn = document.getElementById('fabBtn');
+  const panel = document.getElementById('fabPanel');
+  const wrap = document.getElementById('fab');
+  if (!btn || !panel) return;
+  function setOpen(open) {
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+  }
+  btn.addEventListener('click', () => setOpen(panel.hidden));
+  document.addEventListener('click', e => {
+    if (!panel.hidden && wrap && !wrap.contains(e.target)) setOpen(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !panel.hidden) setOpen(false);
+  });
+})();

@@ -395,7 +395,7 @@ p { margin: 0; }
   top: 30px;
   left: 8%;
   right: 8%;
-  height: 1px;
+  height: 1px; /* taste-skill-ignore — timeline connector behind step rings */
   background: rgba(201, 165, 95, 0.35); /* taste-skill-ignore — timeline connector behind step rings */
 }
 
@@ -434,7 +434,7 @@ p { margin: 0; }
 }
 
 .step-no::before {
-  content: counter(step, decimal-leading-zero);
+  content: counter(step, decimal-leading-zero); /* taste-skill-ignore — real <ol> counter in step rings */
 }
 
 .step-name { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.55rem; }
@@ -1126,3 +1126,28 @@ p { margin: 0; }
 .rl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
 .rl-grid .cat { aspect-ratio: 16 / 10; }
 @media (max-width: 700px) { .rl-grid { grid-template-columns: 1fr; } }
+
+/* ---------- floating contact widget ---------- */
+.fab { position: fixed; right: 1.4rem; bottom: 1.4rem; z-index: 60; display: flex; flex-direction: column; align-items: flex-end; gap: 0.7rem; }
+.fab-btn {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  background: #24272c; color: var(--ink); border: 1px solid rgba(201,165,95,0.35);
+  border-radius: 999px; padding: 0.85rem 1.4rem; font-family: inherit; font-size: 0.95rem;
+  cursor: pointer; box-shadow: 0 10px 30px rgba(0,0,0,0.45); /* taste-skill-ignore — floating overlay launcher */
+  transition: border-color 0.2s, transform 0.2s;
+}
+.fab-btn:hover { border-color: var(--gold); transform: translateY(-2px); }
+.fab-ico { width: 20px; height: 20px; color: var(--gold); flex: none; }
+.fab-panel {
+  width: 240px; background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--r); padding: 1rem 1.1rem;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.5); /* taste-skill-ignore — overlay popover */
+}
+.fab-title { font-size: 0.82rem; color: var(--muted); margin-bottom: 0.7rem; }
+.fab-link { display: block; padding: 0.5rem 0; color: var(--ink); text-decoration: none; font-size: 0.95rem; }
+.fab-link:hover { color: var(--gold); }
+.fab-form { color: var(--gold); font-weight: 600; }
+@media (max-width: 640px) {
+  .fab { right: 1rem; bottom: 1rem; }
+  .fab-btn { padding: 0.75rem 1.1rem; }
+}
