@@ -12,7 +12,7 @@
   --muted: #aaa69b;
   --muted-2: #837c70;
   --grad-photo: sepia(0.45) saturate(1.1) brightness(0.78) contrast(1.05);
-  --grad-photo-hero: sepia(0.25) saturate(1.08) brightness(0.82) contrast(1.04);
+  --grad-photo-hero: sepia(0.35) saturate(1.05) brightness(0.6) contrast(1.05);
   --r: 4px;
 }
 
@@ -189,8 +189,8 @@ p { margin: 0; }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(13,12,10,0.32) 0%, rgba(13,12,10,0.10) 38%, rgba(13,12,10,0.88) 100%), /* taste-skill-ignore — scrim over photo */
-    linear-gradient(90deg, rgba(13,12,10,0.45) 0%, transparent 55%); /* taste-skill-ignore */
+    linear-gradient(180deg, rgba(13,12,10,0.55) 0%, rgba(13,12,10,0.15) 40%, rgba(13,12,10,0.92) 100%), /* taste-skill-ignore — scrim over photo */
+    linear-gradient(90deg, rgba(13,12,10,0.55) 0%, transparent 60%); /* taste-skill-ignore */
 }
 
 .hero-rays {
