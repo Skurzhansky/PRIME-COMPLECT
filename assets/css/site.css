@@ -100,7 +100,7 @@ p { margin: 0; }
   gap: 0.7rem;
   flex-shrink: 0;
 }
-.brand-mark { height: 36px; width: auto; }
+.brand-mark { height: 47px; width: auto; }
 .brand-name {
   font-size: 1.05rem;
   font-weight: 600;
@@ -643,7 +643,7 @@ p { margin: 0; }
   gap: 0.7rem;
   flex-shrink: 0;
 }
-.cab-brand img { height: 36px; width: auto; }
+.cab-brand img { height: 47px; width: auto; }
 .cab-brand span {
   font-size: 1rem;
   font-weight: 600;
