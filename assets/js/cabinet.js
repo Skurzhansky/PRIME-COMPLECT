@@ -61,6 +61,13 @@
     showState();
   });
 
+  const demoBtn = document.getElementById('demoBtn');
+  if (demoBtn) demoBtn.addEventListener('click', () => {
+    loginForm.contact.value = 'demo@primecomplect.ru';
+    loginForm.pass.value = 'demo';
+    loginForm.requestSubmit();
+  });
+
   logoutBtn.addEventListener('click', () => {
     sessionStorage.removeItem(AUTH_KEY);
     location.hash = '';
