@@ -1,22 +1,75 @@
 /* Prime Complect — catalogue data (demo catalogue, structure mirrors globus.world/store) */
 window.PC_CATS = [
   { id: 'living',   ru: 'Диваны и кресла',    en: 'Sofas & armchairs',   img: 'cat-living.jpg',
-    subs: [ ['sofas','Диваны','Sofas'], ['corner','Диваны угловые','Corner sofas'], ['modular','Диваны модульные','Modular sofas'], ['chairs','Кресла','Armchairs'], ['poufs','Пуфы и банкетки','Poufs & benches'] ] },
+    groups: [
+      { ru: 'Диваны и кушетки', en: 'Sofas & daybeds', subs: [ ['sofas','Диваны прямые','Straight sofas'], ['corner','Диваны угловые','Corner sofas'], ['modular','Диваны модульные','Modular sofas'] ] },
+      { ru: 'Кресла и пуфы', en: 'Armchairs & poufs', subs: [ ['chairs','Кресла','Armchairs'], ['poufs','Пуфы','Poufs'], ['benches','Банкетки','Benches'] ] },
+    ] },
   { id: 'bedroom',  ru: 'Кровати и спальня',  en: 'Beds & bedroom',      img: 'cat-bedroom.jpg',
-    subs: [ ['beds','Кровати','Beds'], ['dressers','Комоды и тумбы','Dressers & nightstands'], ['benches','Банкетки','Benches'] ] },
+    groups: [
+      { ru: 'Кровати', en: 'Beds', subs: [ ['beds','Кровати','Beds'] ] },
+      { ru: 'Хранение и банкетки', en: 'Storage & benches', subs: [ ['dressers','Комоды и тумбы','Dressers & nightstands'], ['benches','Банкетки','Benches'] ] },
+    ] },
   { id: 'closet',   ru: 'Шкафы и хранение',   en: 'Wardrobes & storage', img: 'cat-closet.jpg',
-    subs: [ ['systems','Системы хранения','Storage systems'], ['wardrobes','Шкафы','Wardrobes'], ['libraries','Библиотеки','Bookcases'] ] },
+    groups: [
+      { ru: 'Системы хранения', en: 'Storage systems', subs: [ ['systems','Системы хранения','Storage systems'], ['wardrobes','Шкафы','Wardrobes'] ] },
+      { ru: 'Библиотеки', en: 'Bookcases', subs: [ ['libraries','Библиотеки','Bookcases'] ] },
+    ] },
   { id: 'dining',   ru: 'Столы и стулья',     en: 'Tables & chairs',     img: 'cat-dining.jpg',
-    subs: [ ['tables','Обеденные столы','Dining tables'], ['chairs-d','Стулья','Chairs'], ['sideboards','Буфеты и консоли','Sideboards & consoles'] ] },
+    groups: [
+      { ru: 'Столы', en: 'Tables', subs: [ ['tables','Обеденные столы','Dining tables'] ] },
+      { ru: 'Стулья и буфеты', en: 'Chairs & sideboards', subs: [ ['chairs-d','Стулья','Chairs'], ['sideboards','Буфеты и консоли','Sideboards & consoles'] ] },
+    ] },
   { id: 'light',    ru: 'Освещение и декор',  en: 'Lighting & decor',    img: 'cat-light.jpg',
-    subs: [ ['chandeliers','Люстры','Chandeliers'], ['sconces','Бра','Wall lights'], ['lamps','Торшеры и лампы','Floor & table lamps'], ['decor','Декор','Decor'] ] },
+    groups: [
+      { ru: 'Освещение', en: 'Lighting', subs: [ ['chandeliers','Люстры','Chandeliers'], ['sconces','Бра','Wall lights'], ['lamps','Торшеры и лампы','Floor & table lamps'] ] },
+      { ru: 'Декор', en: 'Decor', subs: [ ['decor','Декор','Decor'] ] },
+    ] },
   { id: 'bath',     ru: 'Ванная комната',     en: 'Bathroom',            img: 'cat-bath.jpg',
-    subs: [ ['vanities','Мебель для ванной','Vanity units'], ['fixtures','Сантехника','Fixtures'], ['mirrors','Зеркала','Mirrors'] ] },
+    groups: [
+      { ru: 'Мебель', en: 'Furniture', subs: [ ['vanities','Мебель для ванной','Vanity units'], ['mirrors','Зеркала','Mirrors'] ] },
+      { ru: 'Сантехника', en: 'Fixtures', subs: [ ['fixtures','Сантехника','Fixtures'] ] },
+    ] },
   { id: 'kitchen',  ru: 'Кухни',              en: 'Kitchens',            img: 'cat-kitchen.jpg',
-    subs: [ ['sets','Кухонные гарнитуры','Kitchen sets'], ['islands','Острова','Islands'], ['barstools','Барные стулья','Bar stools'] ] },
+    groups: [
+      { ru: 'Гарнитуры', en: 'Kitchen sets', subs: [ ['sets','Кухонные гарнитуры','Kitchen sets'], ['islands','Острова','Islands'] ] },
+      { ru: 'Стулья', en: 'Stools', subs: [ ['barstools','Барные стулья','Bar stools'] ] },
+    ] },
   { id: 'business', ru: 'Мебель для бизнеса', en: 'Contract furniture',  img: 'cat-office.jpg',
-    subs: [ ['lobby','Лобби и ресепшн','Lobby & reception'], ['restaurant','Рестораны','Restaurants'], ['office','Офисы','Offices'] ] },
+    groups: [
+      { ru: 'Проекты', en: 'Projects', subs: [ ['lobby','Лобби и ресепшн','Lobby & reception'], ['restaurant','Рестораны','Restaurants'], ['office','Офисы','Offices'] ] },
+    ] },
 ];
+
+/* flat list of subcategories per category */
+window.PC_CATS.forEach(c => {
+  c.subs = c.groups.reduce((a, g) => a.concat(g.subs), []);
+});
+
+/* filterable attributes: seats, material */
+window.PC_ATTRS = {
+  textile: { ru: 'Текстиль', en: 'Fabric' },
+  leather: { ru: 'Кожа', en: 'Leather' },
+  velvet:  { ru: 'Бархат', en: 'Velvet' },
+  boucle:  { ru: 'Букле', en: 'Bouclé' },
+  marble:  { ru: 'Мрамор', en: 'Marble' },
+  wood:    { ru: 'Массив дерева', en: 'Solid wood' },
+  metal:   { ru: 'Латунь и металл', en: 'Brass & metal' },
+  glass:   { ru: 'Стекло Murano', en: 'Murano glass' },
+};
+
+const PC_ATTR_MAP = {
+  l1:{seats:3,mat:'velvet'}, l2:{seats:3,mat:'textile'}, l3:{seats:5,mat:'textile'}, l4:{seats:4,mat:'boucle'},
+  l5:{seats:1,mat:'leather'}, l6:{seats:1,mat:'velvet'}, l7:{seats:1,mat:'textile'}, l8:{seats:2,mat:'leather'},
+  b1:{mat:'textile'}, b2:{mat:'velvet'}, b3:{mat:'leather'}, b4:{mat:'wood'}, b5:{mat:'wood'}, b6:{mat:'textile'},
+  c1:{mat:'wood'}, c2:{mat:'wood'}, c3:{mat:'wood'}, c4:{mat:'wood'}, c5:{mat:'wood'}, c6:{mat:'wood'},
+  d1:{seats:8,mat:'marble'}, d2:{seats:6,mat:'marble'}, d3:{seats:6,mat:'wood'}, d4:{seats:1,mat:'leather'},
+  d5:{seats:1,mat:'textile'}, d6:{mat:'wood'}, d7:{mat:'wood'},
+  s1:{mat:'glass'}, s2:{mat:'glass'}, s3:{mat:'metal'}, s4:{mat:'metal'}, s5:{mat:'metal'}, s6:{mat:'glass'},
+  v1:{mat:'marble'}, v2:{mat:'marble'}, v3:{mat:'metal'}, v4:{mat:'marble'}, v5:{mat:'glass'},
+  k1:{mat:'wood'}, k2:{mat:'wood'}, k3:{mat:'marble'}, k4:{seats:1,mat:'leather'}, k5:{seats:1,mat:'textile'},
+  o1:{seats:4,mat:'leather'}, o2:{mat:'wood'}, o3:{seats:1,mat:'textile'}, o4:{seats:3,mat:'textile'}, o5:{seats:1,mat:'leather'}, o6:{seats:8,mat:'wood'},
+};
 
 /* pos — object-position crop so one photo yields several distinct card views */
 window.PC_PRODUCTS = [
@@ -85,3 +138,5 @@ window.PC_PRODUCTS = [
   { id:'o5', cat:'business', sub:'office',    ru:'Кресло рабочее Doge',    en:'Doge office chair',         price:156300, img:'cat-office.jpg', pos:'75% 65%' },
   { id:'o6', cat:'business', sub:'office',    ru:'Стол переговоров Tavolo', en:'Tavolo meeting table',     price:398700, img:'svc-biznes.jpg', pos:'25% 60%', badge:'new' },
 ];
+
+window.PC_PRODUCTS.forEach(p => Object.assign(p, PC_ATTR_MAP[p.id] || {}));

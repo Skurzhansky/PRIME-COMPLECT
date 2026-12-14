@@ -36,54 +36,13 @@
       <button class="burger" id="burger" type="button" aria-label="Меню"><span></span><span></span></button>
     </div>
   </div>
+  <div class="ct-bar" id="ctBar"></div>
 </header>
 
 <main>
   <div class="ct">
-    <nav class="ct-crumbs" aria-label="Хлебные крошки">
-      <a href="index.html" data-i18n="ct.home">Главная</a><span>/</span><span data-i18n="nav.catalog">Каталог</span>
-    </nav>
-
-    <div class="ct-layout">
-      <aside class="ct-aside" id="ctAside" aria-label="Категории"></aside>
-
-      <div class="ct-main">
-        <div class="ct-head">
-          <div>
-            <h1 class="ct-title" id="ctTitle">Каталог</h1>
-            <p class="ct-count" id="ctCount"></p>
-          </div>
-          <label class="ct-sort">
-            <span class="ct-sort-label" data-i18n="ct.sort">Сортировать</span>
-            <select id="ctSort">
-              <option value="pop" data-i18n="ct.sort-pop">По популярности</option>
-              <option value="cheap" data-i18n="ct.sort-cheap">Подешевле</option>
-              <option value="exp" data-i18n="ct.sort-exp">Подороже</option>
-            </select>
-          </label>
-        </div>
-
-        <div class="ct-chips" id="ctChips"></div>
-
-        <div class="pgrid" id="ctGrid"></div>
-
-        <div class="ct-faq" id="ctFaq">
-          <h2 class="ct-faq-h" data-i18n="ct.faq-h">Часто задаваемые вопросы</h2>
-          <details class="ct-faq-i">
-            <summary data-i18n="ct.faq1q">Можно ли изменить размеры и отделку товара?</summary>
-            <p data-i18n="ct.faq1a">Да — большинство моделей доступны в нестандартных размерах и любой отделке из фабричной библиотеки тканей и материалов.</p>
-          </details>
-          <details class="ct-faq-i">
-            <summary data-i18n="ct.faq2q">Что входит в указанную цену?</summary>
-            <p data-i18n="ct.faq2a">Цена фабрики в базовой конфигурации. Доставку, таможню и сборку считаем в смете отдельно — прозрачно и до договора.</p>
-          </details>
-          <details class="ct-faq-i">
-            <summary data-i18n="ct.faq3q">Сколько ждать заказ?</summary>
-            <p data-i18n="ct.faq3a">Производство занимает около месяца, доставка контейнером — 3–4 недели. Менеджер сообщит точные сроки по спецификации.</p>
-          </details>
-        </div>
-      </div>
-    </div>
+    <nav class="ct-crumbs" id="ctCrumbs" aria-label="Хлебные крошки"></nav>
+    <div id="ctPage"></div>
   </div>
 </main>
 
