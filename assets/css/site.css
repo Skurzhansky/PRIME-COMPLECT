@@ -200,9 +200,9 @@ p { margin: 0; }
   pointer-events: none;
   mix-blend-mode: screen; /* taste-skill-ignore — additive light over photo */
   background:
-    linear-gradient(112deg, transparent 36%, rgba(240, 208, 140, 0.05) 44%, rgba(240, 208, 140, 0.11) 50%, rgba(240, 208, 140, 0.05) 56%, transparent 64%), /* taste-skill-ignore — window light shaft */
-    linear-gradient(105deg, transparent 60%, rgba(240, 208, 140, 0.04) 66%, rgba(240, 208, 140, 0.08) 71%, transparent 78%), /* taste-skill-ignore — second shaft */
-    linear-gradient(124deg, transparent 16%, rgba(240, 208, 140, 0.05) 27%, transparent 40%); /* taste-skill-ignore — faint shaft */
+    linear-gradient(112deg, transparent 36%, rgba(240, 208, 140, 0.07) 44%, rgba(240, 208, 140, 0.17) 50%, rgba(240, 208, 140, 0.07) 56%, transparent 64%), /* taste-skill-ignore — window light shaft */
+    linear-gradient(105deg, transparent 60%, rgba(240, 208, 140, 0.06) 66%, rgba(240, 208, 140, 0.12) 71%, transparent 78%), /* taste-skill-ignore — second shaft */
+    linear-gradient(124deg, transparent 16%, rgba(240, 208, 140, 0.08) 27%, transparent 40%); /* taste-skill-ignore — faint shaft */
   animation: raysBreathe 26s ease-in-out infinite alternate;
 }
 

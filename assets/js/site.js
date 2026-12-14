@@ -96,7 +96,7 @@
       vy: (2.5 + Math.random() * 4) / 60,
       sw: 8 + Math.random() * 26,
       swT: 6000 + Math.random() * 9000,
-      a: 0.05 + Math.random() * 0.09,
+      a: 0.11 + Math.random() * 0.15,
       tw: 0.09 + Math.random() * 0.16,
       ph: Math.random() * Math.PI * 2,
       hue: 36 + Math.random() * 10
