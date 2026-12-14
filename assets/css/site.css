@@ -634,6 +634,7 @@ p { margin: 0; }
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1.4fr;
   gap: 2.5rem;
+  align-items: center;
 }
 
 .foot-brand { display: flex; flex-direction: column; gap: 0.8rem; }
