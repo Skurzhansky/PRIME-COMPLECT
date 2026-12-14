@@ -1174,7 +1174,7 @@ p { margin: 0; }
 .ct-cat { padding: 0.45rem 0; color: var(--muted); font-size: 0.95rem; }
 .ct-cat:hover { color: var(--ink); }
 .ct-cat.on { color: var(--gold); font-weight: 600; }
-.ct-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; flex-wrap: wrap; }
+.ct-head { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
 .ct-title { font-size: 2rem; }
 .ct-count { color: var(--muted); font-size: 0.9rem; margin-top: 0.35rem; }
 .ct-sort { display: flex; align-items: center; gap: 0.6rem; }
