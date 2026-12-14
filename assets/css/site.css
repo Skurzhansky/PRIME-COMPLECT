@@ -24,7 +24,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Literata", Georgia, serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 16px;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
@@ -777,7 +777,7 @@ p { margin: 0; }
   flex-direction: column;
   gap: 0.9rem;
 }
-.login-mark { height: 84px; width: auto; }
+.login-mark { height: 110px; width: auto; align-self: center; object-fit: contain; }
 .login-title { font-size: 1.5rem; font-weight: 600; }
 .login-sub { font-size: 0.95rem; color: var(--muted); }
 .login-card form { display: flex; flex-direction: column; gap: 1rem; margin-top: 0.5rem; }
