@@ -797,6 +797,26 @@ p { margin: 0; }
 }
 .login-demo:hover { color: var(--gold-hi); }
 
+.pass-wrap { position: relative; }
+.pass-wrap input { padding-right: 3rem; width: 100%; }
+.pass-eye {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  padding: 0.45rem;
+  color: var(--muted);
+  cursor: pointer;
+  display: flex;
+}
+.pass-eye svg { width: 20px; height: 20px; }
+.pass-eye .eye-off { display: none; }
+.pass-eye.on .eye-off { display: block; }
+.pass-eye.on svg:first-child { display: none; }
+.pass-eye:hover { color: var(--gold); }
+
 /* dashboard */
 
 .cab-main {

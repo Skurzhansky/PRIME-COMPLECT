@@ -46,7 +46,13 @@
       </div>
       <div class="field">
         <label for="loginPass" data-i18n="login.pass">Пароль</label>
-        <input id="loginPass" name="pass" type="password" autocomplete="current-password" required>
+        <div class="pass-wrap">
+          <input id="loginPass" name="pass" type="password" autocomplete="current-password" required>
+          <button class="pass-eye" id="passEye" type="button" data-i18n-aria="login.eye" aria-label="Показать пароль">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16"/><path d="M10.6 6.1A10.9 10.9 0 0 1 12 5.5c6.5 0 10 6.5 10 6.5a17.6 17.6 0 0 1-2.7 3.6M6.3 7.4A17 17 0 0 0 2 12s3.5 6.5 10 6.5a10.7 10.7 0 0 0 3.3-.5"/><path d="M9.9 9.9a2.6 2.6 0 0 0 3.7 3.7"/></svg>
+          </button>
+        </div>
       </div>
       <p class="form-error" id="loginError" role="alert" hidden>Заполните оба поля</p>
       <button class="btn" type="submit" data-i18n="login.btn">Войти в кабинет</button>

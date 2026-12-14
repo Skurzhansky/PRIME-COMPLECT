@@ -68,6 +68,16 @@
     loginForm.requestSubmit();
   });
 
+  const passEye = document.getElementById('passEye');
+  if (passEye) passEye.addEventListener('click', () => {
+    const input = document.getElementById('loginPass');
+    const show = input.type === 'password';
+    input.type = show ? 'text' : 'password';
+    passEye.classList.toggle('on', show);
+    passEye.setAttribute('aria-label', PC.t(show ? 'login.hide' : 'login.eye'));
+    input.focus();
+  });
+
   logoutBtn.addEventListener('click', () => {
     sessionStorage.removeItem(AUTH_KEY);
     location.hash = '';
