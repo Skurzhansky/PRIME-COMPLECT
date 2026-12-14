@@ -664,8 +664,8 @@ p { margin: 0; }
   align-items: center;
 }
 
-.foot-brand { display: flex; flex-direction: column; gap: 0.8rem; }
-.foot-mark { height: 74px; width: auto; align-self: flex-start; }
+.foot-brand { display: flex; flex-direction: column; gap: 0.8rem; align-items: center; text-align: center; }
+.foot-mark { height: 74px; width: auto; align-self: center; }
 .foot-slim { font-size: 0.82rem; color: var(--muted-2); align-self: end; }
 .foot-tag { font-size: 0.9rem; color: var(--muted); max-width: 30ch; }
 
@@ -1183,7 +1183,8 @@ p { margin: 0; }
 }
 
 /* ---------- social row ---------- */
-.soc-row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.foot-soc { align-items: center; text-align: center; }
+.soc-row { display: flex; gap: 0.6rem; flex-wrap: wrap; justify-content: center; }
 .soc {
   width: 42px; height: 42px; border-radius: 50%;
   display: inline-flex; align-items: center; justify-content: center;
