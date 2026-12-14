@@ -485,7 +485,7 @@ p { margin: 0; }
   font-feature-settings: "lnum" 1;
 }
 .bstat-cap { font-size: 0.85rem; color: var(--muted); }
-.bstat-plus { font-size: 0.62em; vertical-align: 0.42em; margin-left: 0.06em; }
+.bstat-plus { font-family: Georgia, serif; }
 
 /* ---------- reviews ---------- */
 
