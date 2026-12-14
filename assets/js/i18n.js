@@ -202,8 +202,8 @@
       'foot.nav': 'Разделы',
       'foot.cab': 'Кабинет',
       'foot.ph': 'Фотографии',
-      'foot.credits': 'Интерьеры — rawpixel (CC0), Wikimedia Commons, Flickr. Вилла в Тоскане — Villa Medicea di Lilliano, CC BY-SA. Флоренция — xiquinhosilva, CC BY 2.0. Библиотека — Basile Morin, CC BY-SA 4.0.',
-      'foot.line': '© Prime Complect — дилерская комплектация интерьеров',
+      'foot.credits': 'Wikimedia Commons · rawpixel · Flickr',
+      'foot.line': '© Prime Complect — дилерская комплектация интерьеров · фото: Wikimedia Commons, rawpixel, Flickr',
 
       'cab.orders': 'Заказы',
       'cab.docs': 'Документы',
@@ -450,8 +450,8 @@
       'foot.nav': 'Sections',
       'foot.cab': 'Account',
       'foot.ph': 'Photography',
-      'foot.credits': 'Interiors — rawpixel (CC0), Wikimedia Commons, Flickr. Tuscan villa — Villa Medicea di Lilliano, CC BY-SA. Florence — xiquinhosilva, CC BY 2.0. Library — Basile Morin, CC BY-SA 4.0.',
-      'foot.line': '© Prime Complect — dealer furnishing of interiors',
+      'foot.credits': 'Wikimedia Commons · rawpixel · Flickr',
+      'foot.line': '© Prime Complect — dealer furnishing of interiors · photos: Wikimedia Commons, rawpixel, Flickr',
 
       'cab.orders': 'Orders',
       'cab.docs': 'Documents',

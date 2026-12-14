@@ -474,11 +474,13 @@ p { margin: 0; }
   gap: 2.6rem;
   margin-bottom: 1.8rem;
 }
+.bstat { min-width: 7.5rem; }
 .bstat-num {
   font-size: 2.1rem;
   font-weight: 500;
   color: var(--gold);
   line-height: 1.1;
+  margin-bottom: 0.35rem;
 }
 .bstat-cap { font-size: 0.85rem; color: var(--muted); }
 
@@ -634,6 +636,7 @@ p { margin: 0; }
 
 .foot-brand { display: flex; flex-direction: column; gap: 0.8rem; }
 .foot-mark { height: 74px; width: auto; align-self: flex-start; }
+.foot-slim { font-size: 0.82rem; color: var(--muted-2); align-self: end; }
 .foot-tag { font-size: 0.9rem; color: var(--muted); max-width: 30ch; }
 
 .foot-col { display: flex; flex-direction: column; gap: 0.55rem; }
