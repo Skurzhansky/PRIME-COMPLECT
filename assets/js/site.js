@@ -15,7 +15,7 @@
   /* ---------- entrance reveals ---------- */
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const targets = document.querySelectorAll(
-    '.cat, .adv-item, .svc, .step, .rev, .sec-head, .brand-ph, .brand-txt, .cta-txt, .cta-form'
+    '.cat, .adv-item, .svccard, .step, .rev, .sec-head, .brand-ph, .brand-txt, .cta-txt, .cta-form'
   );
   if (!reduced && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver(entries => {
