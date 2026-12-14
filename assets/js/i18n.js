@@ -55,8 +55,8 @@
       'pg.cta': 'Обсудить поездку',
       'pg.cta2': 'Заказать проект',
       'pg.cta3': 'Обсудить объект',
-      'pg.cta4': 'Обсудить инвестицию',
       'pg.cta4': 'Рассчитать доставку',
+      'pg.cta5': 'Получить расчёт окупаемости',
 
       'pg1.title': 'Мебельные туры в Италию',
       'pg1.lead': 'Двух–трёхдневная поездка с менеджером Prime Complect: фабрики в Тоскане, шоурумы Флоренции и Милана, выбор материалов на месте.',
@@ -314,8 +314,8 @@
       'pg.cta': 'Discuss the trip',
       'pg.cta2': 'Request a project',
       'pg.cta3': 'Discuss the site',
-      'pg.cta4': 'Discuss the investment',
       'pg.cta4': 'Estimate delivery',
+      'pg.cta5': 'Get a payback estimate',
 
       'pg1.title': 'Furniture tours to Italy',
       'pg1.lead': 'A two-to-three-day trip with a Prime Complect manager: factories in Tuscany, Florence and Milan showrooms, materials chosen on the spot.',
