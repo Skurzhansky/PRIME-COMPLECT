@@ -109,7 +109,7 @@
     syncFav();
     fb.addEventListener('click', () => { toggleFav(p.id); syncFav(); });
     bindFavs(prodPage);
-    document.addEventListener('pc:lang', () => location.reload());
+    document.addEventListener('pc:lang', e => { if (e.detail && e.detail.lang !== lang()) location.reload(); });
     return;
   }
 
@@ -262,5 +262,5 @@
   document.querySelectorAll('[data-fab-contact]').forEach(a => {
     a.setAttribute('href', 'index.html#contact');
   });
-  document.addEventListener('pc:lang', () => location.reload());
+  document.addEventListener('pc:lang', e => { if (e.detail && e.detail.lang !== lang()) location.reload(); });
 })();
