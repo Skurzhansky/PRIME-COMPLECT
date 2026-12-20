@@ -218,13 +218,14 @@ h1, h2, h3, h4,
 .hsign {
   display: inline-flex;
   align-items: center;
-  padding: 0.55rem 1.45rem;
+  padding: 0.4rem 0.95rem;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r);
   color: var(--text);
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  background: rgba(255, 255, 255, 0.55); /* taste-skill-ignore — sign-in pill */
+  letter-spacing: 0.02em;
+  background: rgba(255, 255, 255, 0.55); /* taste-skill-ignore — sign-in chip */
   transition: border-color 0.2s ease, color 0.2s ease;
 }
 .hsign:hover { border-color: var(--gold); color: var(--gold); }
