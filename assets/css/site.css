@@ -1434,6 +1434,21 @@ h1, h2, h3, h4,
 .ct-group-h { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 1rem; }
 .ct-sort-row { display: flex; justify-content: flex-end; margin-bottom: 1rem; }
 
+.show-title { font-family: var(--fh); text-align: center; font-size: clamp(1.9rem, 3.4vw, 2.9rem); line-height: 1.15; margin: 1.2rem auto 0.6rem; max-width: 20em; }
+.show-sub { text-align: center; color: var(--muted-2); margin: 0 auto 2.4rem; max-width: 38em; }
+.show-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.4rem; }
+.show-tile { display: block; grid-column: span 2; }
+.show-tile.big { grid-column: span 3; }
+.show-img { display: block; border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 3; background: var(--panel); }
+.show-tile.big .show-img { aspect-ratio: 16 / 10; }
+.show-img img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.85) brightness(0.95); transition: transform 0.6s ease; }
+.show-tile:hover .show-img img { transform: scale(1.045); }
+.show-name { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; margin-top: 0.7rem; font-family: var(--fh); font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+.show-tile:hover .show-name { color: var(--gold-hi); }
+.show-n { font-family: var(--fb); font-size: 0.78rem; font-weight: 400; color: var(--muted-2); white-space: nowrap; }
+.show-all { text-align: center; margin: 2.4rem 0 0; font-weight: 600; }
+.show-all a { color: var(--gold-hi); }
+.show-all a:hover { text-decoration: underline; }
 .ct-tiles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
 .ct-tile { display: block; }
 .ct-tile-img {
@@ -1478,6 +1493,11 @@ h1, h2, h3, h4,
 }
 @media (max-width: 560px) {
   .ct-tiles { grid-template-columns: repeat(2, 1fr); }
+  .show-grid { grid-template-columns: repeat(2, 1fr); gap: 0.9rem; }
+  .show-tile { grid-column: span 1; }
+  .show-tile.big { grid-column: span 2; }
+  .show-name { font-size: 1rem; }
+  .show-title { font-size: 1.7rem; }
 }
 
 /* ---------- brief 2026: statuses, currency, cases, journal, honesty ---------- */

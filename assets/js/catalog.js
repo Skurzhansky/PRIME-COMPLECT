@@ -147,8 +147,25 @@
     (active ? `<a href="catalog.html?cat=${cat}">${cName(active)}</a>` : `<span>${t('ct.all-title')}</span>`) +
     (activeSub ? `<span>/</span><span>${sName(activeSub)}</span>` : '');
 
+  /* ---------- case S: catalogue root — showcase of section tiles ---------- */
+  if (!active && !q.get('all') && !document.body.hasAttribute('data-sale')) {
+    document.getElementById('ctCrumbs').innerHTML =
+      `<a href="index.html">${t('ct.home')}</a><span>/</span><span>${t('nav.catalog')}</span>`;
+    page.innerHTML = `
+      <h1 class="show-title">${t('ct.show-title')}</h1>
+      <p class="show-sub">${t('ct.show-sub')}</p>
+      <div class="show-grid">${CATS.map((c, i) => {
+        const n = ALL.filter(p => p.cat === c.id).length;
+        return `<a class="show-tile${i < 2 ? ' big' : ''}" href="catalog.html?cat=${c.id}">
+          <span class="show-img"><img src="assets/${c.img}" alt="${cName(c)}" loading="lazy" decoding="async"></span>
+          <span class="show-name">${cName(c)}<span class="show-n">${n} ${t('ct.items')}</span></span>
+        </a>`;
+      }).join('')}</div>
+      <p class="show-all"><a href="catalog.html?all=1">${t('ct.show-all')} →</a></p>`;
+  }
+
   /* ---------- case A: category landing — group tiles + popular ---------- */
-  if (active && !activeSub) {
+  else if (active && !activeSub) {
     const catProducts = ALL.filter(p => p.cat === cat);
     page.innerHTML = `
       <h1 class="ct-title">${cName(active)} <span class="ct-count">${catProducts.length} ${t('ct.items')}</span></h1>
