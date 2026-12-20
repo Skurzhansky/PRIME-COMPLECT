@@ -766,7 +766,9 @@ h1, h2, h3, h4,
 /* ---------- footer ---------- */
 
 .foot {
-  background: var(--bg-soft);
+  background:
+    linear-gradient(180deg, rgba(244, 238, 225, 0.9) 0%, rgba(236, 228, 212, 0.78) 55%, rgba(236, 228, 212, 0.72) 100%), /* taste-skill-ignore — sand veil over photo */
+    url("../cat-terrace.webp") center 62% / cover no-repeat;
   padding: 3.4rem 1.5rem 1.6rem;
 }
 
@@ -794,20 +796,6 @@ h1, h2, h3, h4,
   margin-bottom: 0.3rem;
 }
 .foot-credits p:last-child { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
-
-.foot-banner {
-  max-width: 1280px;
-  margin: 2.6rem auto 0;
-  border-radius: var(--r);
-  overflow: hidden;
-}
-.foot-banner img {
-  width: 100%;
-  height: clamp(160px, 24vw, 320px);
-  object-fit: cover;
-  object-position: 50% 62%;
-  filter: var(--grad-photo);
-}
 
 .foot-line {
   max-width: 1280px;
