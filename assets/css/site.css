@@ -202,17 +202,12 @@ h1, h2, h3, h4,
 .navcat:hover span { color: inherit; }
 
 .hicon {
-  display: flex;
-  flex-direction: column;
+  display: inline-flex;
   align-items: center;
-  gap: 0.18rem;
   color: var(--muted);
-  font-size: 0.68rem;
-  letter-spacing: 0.02em;
   transition: color 0.2s ease;
-  white-space: nowrap;
 }
-.hicon svg { width: 21px; height: 21px; }
+.hicon svg { width: 22px; height: 22px; }
 .hicon:hover { color: var(--gold); }
 
 .hsign {
