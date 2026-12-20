@@ -110,8 +110,8 @@ h1, h2, h3, h4,
   inset: 0 0 auto 0;
   z-index: 50;
   background: transparent;
-  border-bottom: 1px solid transparent;
-  transition: background 0.35s ease, border-color 0.35s ease; /* taste-skill-ignore */
+  border-bottom: 1px solid transparent; /* taste-skill-ignore — header edge appears on scroll */
+  transition: background 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease;
 }
 .head.solid {
   background: rgba(244, 238, 225, 0.92);
@@ -119,6 +119,14 @@ h1, h2, h3, h4,
   -webkit-backdrop-filter: blur(14px); /* taste-skill-ignore */
   border-bottom-color: var(--line-soft); /* taste-skill-ignore — sticky header edge */
 }
+
+/* text color fades with the header frame */
+.head .headnav a,
+.head .brand-name,
+.head .hicon,
+.head .hsign,
+.head .lang { transition: color 0.4s ease, border-color 0.4s ease, background 0.4s ease; }
+.head .burger span { transition: background 0.4s ease; }
 
 /* header over hero photo — light on dark until it turns solid */
 .has-hero .head:not(.solid) .headnav a { color: rgba(234, 232, 226, 0.88); }
