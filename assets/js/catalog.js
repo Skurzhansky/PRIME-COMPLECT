@@ -35,7 +35,7 @@
 
   function subImg(catId, subSlug) {
     const p = ALL.find(x => x.cat === catId && x.sub === subSlug);
-    return p ? { img: p.img, pos: p.pos } : { img: 'cat-living.jpg', pos: '50% 50%' };
+    return p ? { img: p.img, pos: p.pos } : { img: 'cat-living.webp', pos: '50% 50%' };
   }
 
   function cardHTML(p) {

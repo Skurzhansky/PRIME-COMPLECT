@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cabinet.html
+Disallow: /rooms/
+
+Sitemap: https://skurzhansky.github.io/PRIME-COMPLECT/sitemap.xml
