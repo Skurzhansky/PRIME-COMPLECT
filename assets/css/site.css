@@ -766,10 +766,13 @@ h1, h2, h3, h4,
 /* ---------- footer ---------- */
 
 .foot {
+  background: var(--bg-soft);
+  padding: 3.4rem 1.5rem 1.6rem;
+}
+.has-hero .foot {
   background:
     linear-gradient(180deg, rgba(244, 238, 225, 0.9) 0%, rgba(236, 228, 212, 0.78) 55%, rgba(236, 228, 212, 0.72) 100%), /* taste-skill-ignore — sand veil over photo */
     url("../cat-terrace.webp") center 62% / cover no-repeat;
-  padding: 3.4rem 1.5rem 1.6rem;
 }
 
 .foot-in {
