@@ -12,6 +12,14 @@
     });
   }
 
+  /* ---------- header solid on scroll ---------- */
+  const head = document.querySelector('.head');
+  if (head) {
+    const syncHead = () => head.classList.toggle('solid', scrollY > 40);
+    syncHead();
+    addEventListener('scroll', syncHead, { passive: true });
+  }
+
   /* ---------- entrance reveals ---------- */
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const targets = document.querySelectorAll(
