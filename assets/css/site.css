@@ -42,7 +42,8 @@
 
 html { scroll-behavior: smooth; font-size: 106.25%; }
 
-html, body { overflow-x: hidden; }
+html { overflow-x: hidden; }
+body { overflow-x: clip; }
 
 body {
   margin: 0;
@@ -1292,7 +1293,7 @@ h1, h2, h3, h4,
   display: inline-flex; align-items: center; gap: 0.6rem;
   background: #24272c; color: #eae8e2; border: 1px solid rgba(201,165,95,0.35);
   border-radius: 999px; padding: 0.85rem 1.4rem; font-family: inherit; font-size: 0.95rem;
-  cursor: pointer; box-shadow: 0 10px 30px rgba(0,0,0,0.45); /* taste-skill-ignore — floating overlay launcher */
+  cursor: pointer; box-shadow: 0 6px 18px rgba(43,36,23,0.25); /* taste-skill-ignore — floating overlay launcher */
   transition: border-color 0.2s, transform 0.2s;
 }
 .fab-btn:hover { border-color: var(--gold); transform: translateY(-2px); }
