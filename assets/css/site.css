@@ -179,6 +179,8 @@ h1, h2, h3, h4,
   white-space: nowrap;
 }
 .headnav a:hover { color: var(--gold-hi); }
+.navcat-t { display: inline-flex; align-items: center; gap: 0.5rem; }
+.navcat-t svg { width: 14px; height: 11px; flex-shrink: 0; }
 
 .headside {
   display: flex;
