@@ -187,6 +187,7 @@ h1, h2, h3, h4,
   align-items: center;
   gap: 1rem;
   flex-shrink: 0;
+  margin-left: auto;
 }
 .hicon {
   display: inline-flex;
@@ -205,7 +206,7 @@ h1, h2, h3, h4,
   border-radius: var(--r);
   color: var(--text);
   font-size: 0.8rem;
-  line-height: 1.55;
+  line-height: 1.2;
   font-weight: 600;
   letter-spacing: 0.02em;
   background: rgba(255, 255, 255, 0.55); /* taste-skill-ignore — sign-in chip */
@@ -220,6 +221,7 @@ h1, h2, h3, h4,
   font-family: inherit;
   font-size: 0.8rem;
   letter-spacing: 0.08em;
+  line-height: 1.2;
   padding: 0.35rem 0.7rem;
   border-radius: var(--r);
   cursor: pointer;
@@ -844,8 +846,9 @@ h1, h2, h3, h4,
   .brand { gap: 0.55rem; min-width: 0; }
   .brand-mark { height: 46px; }
   .brand-name { font-size: 0.85rem; }
-  .headside { gap: 0.55rem; }
-  .hsign { padding: 0.35rem 0.7rem; }
+  .headside { gap: 0.45rem; }
+  .hsign, .lang { padding: 0.3rem 0.55rem; font-size: 0.75rem; }
+  .burger { padding: 0.5rem 0.45rem; }
   .casegrid, .jrgrid { grid-template-columns: 1fr; }
   .hero { min-height: 84vh; }
   .hero-in { padding-bottom: 3.5rem; }
