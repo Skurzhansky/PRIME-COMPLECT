@@ -186,23 +186,6 @@ h1, h2, h3, h4,
   gap: 1rem;
   flex-shrink: 0;
 }
-.navcat {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  background: var(--gold);
-  color: #f5efdf !important;
-  font-weight: 700;
-  font-size: 0.88rem;
-  letter-spacing: 0.03em;
-  padding: 0.55rem 1.1rem;
-  border-radius: var(--r);
-  transition: filter 0.2s ease;
-}
-.navcat svg { width: 15px; height: 12px; flex-shrink: 0; }
-.navcat:hover { filter: brightness(1.1); }
-.navcat:hover span { color: inherit; }
-
 .hicon {
   display: inline-flex;
   align-items: center;
