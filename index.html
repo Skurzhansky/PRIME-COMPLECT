@@ -41,18 +41,20 @@
 
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-bg"><img src="assets/hero.jpg" alt="" fetchpriority="high">
+    <div class="hero-bg">
+      <div class="hero-slides" id="heroSlides">
+        <img class="hs on" src="assets/hero.jpg" alt="" fetchpriority="high">
+        <img class="hs" src="assets/svc-dizayn-3.jpg" alt="" loading="lazy" decoding="async">
+        <img class="hs" src="assets/cat-living.jpg" alt="" loading="lazy" decoding="async">
+        <img class="hs" src="assets/cat-bedroom.jpg" alt="" loading="lazy" decoding="async">
+        <img class="hs" src="assets/cat-dining.jpg" alt="" loading="lazy" decoding="async">
+      </div>
       <div class="hero-rays" aria-hidden="true"></div>
       <canvas class="hero-dust" id="heroDust" aria-hidden="true"></canvas>
+      <div class="hero-dots" id="heroDots" aria-hidden="true"></div>
     </div>
     <div class="hero-in">
       <h1 class="hero-title" data-i18n="hero.title">Интерьеры уровня премиальных брендов</h1>
-      <p class="hero-sub" data-i18n="hero.sub">Бюро комплектации интерьеров под ключ: мебель в стиле Baxter, Minotti, Poliform — фабричное исполнение по референсу и экономия 40–60% от цен шоурумов.</p>
-      <div class="hero-cta">
-        <a class="btn" href="#contact" data-i18n="hero.cta">Рассчитать стоимость проекта</a>
-        <a class="btn btn-ghost" href="catalog.html" data-i18n="hero.catalog">Каталог</a>
-      </div>
-      <div class="hub-line"><span>Дубай</span><span>Москва</span><span>Европа</span></div>
       <p class="hero-note" data-i18n="hero.note">Позиции каталога — фабричные аналоги и исполнение по референсу; не являются продукцией упомянутых марок.</p>
     </div>
   </section>
@@ -86,38 +88,62 @@
       <p class="sec-text" data-i18n="cat.text">Мебель, свет, панели и декор — «в стиле брендов», под заказ и в наличии. Каждую позицию считаем под ваш проект.</p>
     </div>
     <div class="cats">
-      <a class="cat" href="catalog.html?cat=living">
-        <img src="assets/cat-living.jpg" alt="" loading="lazy" decoding="async">
-        <span class="cat-label"><span class="cat-name" data-i18n="cat.1">Гостиная</span><span class="cat-sub" data-i18n="cat.1s">диваны, кресла, столики</span></span>
-      </a>
-      <a class="cat" href="catalog.html?cat=dining">
-        <img src="assets/cat-dining.jpg" alt="" loading="lazy" decoding="async">
-        <span class="cat-label"><span class="cat-name" data-i18n="cat.2">Столовая</span><span class="cat-sub" data-i18n="cat.2s">столы, стулья, буфеты</span></span>
-      </a>
-      <a class="cat" href="catalog.html?cat=bedroom">
-        <img src="assets/cat-bedroom.jpg" alt="" loading="lazy" decoding="async">
-        <span class="cat-label"><span class="cat-name" data-i18n="cat.3">Спальня</span><span class="cat-sub" data-i18n="cat.3s">кровати, комоды, банкетки</span></span>
-      </a>
-      <a class="cat" href="catalog.html?cat=kitchen">
-        <img src="assets/cat-kitchen.jpg" alt="" loading="lazy" decoding="async">
-        <span class="cat-label"><span class="cat-name" data-i18n="cat.4">Кухни</span><span class="cat-sub" data-i18n="cat.4s">гарнитуры по проекту</span></span>
-      </a>
-      <a class="cat" href="catalog.html?cat=bath">
-        <img src="assets/cat-bath.jpg" alt="" loading="lazy" decoding="async">
-        <span class="cat-label"><span class="cat-name" data-i18n="cat.5">Ванная комната</span><span class="cat-sub" data-i18n="cat.5s">мрамор, сантехника</span></span>
-      </a>
-      <a class="cat" href="catalog.html?cat=closet">
-        <img src="assets/cat-closet.jpg" alt="" loading="lazy" decoding="async">
-        <span class="cat-label"><span class="cat-name" data-i18n="cat.6">Гардеробные</span><span class="cat-sub" data-i18n="cat.6s">системы хранения</span></span>
-      </a>
-      <a class="cat" href="catalog.html?cat=light">
-        <img src="assets/cat-light.jpg" alt="" loading="lazy" decoding="async">
-        <span class="cat-label"><span class="cat-name" data-i18n="cat.7">Освещение и декор</span><span class="cat-sub" data-i18n="cat.7s">стекло Murano, латунь</span></span>
-      </a>
-      <a class="cat" href="catalog.html?cat=business">
-        <img src="assets/cat-office.jpg" alt="" loading="lazy" decoding="async">
-        <span class="cat-label"><span class="cat-name" data-i18n="cat.8">Для бизнеса</span><span class="cat-sub" data-i18n="cat.8s">отели, рестораны, офисы</span></span>
-      </a>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=living">
+          <img src="assets/cat-living.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.1">Гостиная</span></span>
+        </a>
+        <span class="cat-subs" data-subs="living"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=dining">
+          <img src="assets/cat-dining.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.2">Столовая</span></span>
+        </a>
+        <span class="cat-subs" data-subs="dining"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=bedroom">
+          <img src="assets/cat-bedroom.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.3">Спальня</span></span>
+        </a>
+        <span class="cat-subs" data-subs="bedroom"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=kitchen">
+          <img src="assets/cat-kitchen.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.4">Кухни</span></span>
+        </a>
+        <span class="cat-subs" data-subs="kitchen"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=bath">
+          <img src="assets/cat-bath.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.5">Ванная комната</span></span>
+        </a>
+        <span class="cat-subs" data-subs="bath"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=closet">
+          <img src="assets/cat-closet.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.6">Гардеробные</span></span>
+        </a>
+        <span class="cat-subs" data-subs="closet"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=light">
+          <img src="assets/cat-light.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.7">Освещение и декор</span></span>
+        </a>
+        <span class="cat-subs" data-subs="light"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=business">
+          <img src="assets/cat-office.jpg" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.8">Для бизнеса</span></span>
+        </a>
+        <span class="cat-subs" data-subs="business"></span>
+      </div>
     </div>
   </section>
 
@@ -418,6 +444,7 @@
 </div>
 
 <script src="assets/js/i18n.js"></script>
+<script src="assets/js/products.js"></script>
 <script src="assets/js/site.js"></script>
 </body>
 </html>

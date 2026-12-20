@@ -144,3 +144,57 @@
   addEventListener('resize', () => { size(); spawn(); });
   document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
 })();
+
+/* ---------- hero slider ---------- */
+(function () {
+  const wrap = document.getElementById('heroSlides');
+  if (!wrap) return;
+  const imgs = [...wrap.querySelectorAll('.hs')];
+  const dots = document.getElementById('heroDots');
+  if (imgs.length < 2) return;
+  let cur = 0, timer = 0;
+
+  imgs.forEach((_, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = i === 0 ? 'on' : '';
+    b.setAttribute('aria-label', 'Slide ' + (i + 1));
+    b.addEventListener('click', () => { show(i); restart(); });
+    dots.appendChild(b);
+  });
+  const dEls = [...dots.children];
+
+  function show(i) {
+    imgs[cur].classList.remove('on');
+    dEls[cur].classList.remove('on');
+    cur = i;
+    imgs[cur].classList.add('on');
+    dEls[cur].classList.add('on');
+  }
+  function restart() {
+    clearInterval(timer);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      timer = setInterval(() => show((cur + 1) % imgs.length), 5500);
+    }
+  }
+  restart();
+})();
+
+/* ---------- catalogue zone sub-links (flat-style) ---------- */
+(function () {
+  const els = document.querySelectorAll('[data-subs]');
+  if (!els.length || !window.PC_CATS) return;
+  function render() {
+    const l = (window.PC && PC.lang) || 'ru';
+    els.forEach(el => {
+      const c = PC_CATS.find(x => x.id === el.dataset.subs);
+      if (!c) return;
+      const subs = c.groups.flatMap(g => g.subs);
+      el.innerHTML = subs
+        .map(s => `<a href="catalog.html?cat=${c.id}&sub=${s[0]}">${l === 'en' ? s[2] : s[1]}</a>`)
+        .join('<span class="cs-sep">·</span>');
+    });
+  }
+  render();
+  document.addEventListener('pc:lang', render);
+})();
