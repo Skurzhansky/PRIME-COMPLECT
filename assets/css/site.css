@@ -215,11 +215,12 @@ h1, h2, h3, h4,
 .hsign {
   display: inline-flex;
   align-items: center;
-  padding: 0.4rem 0.95rem;
+  padding: 0.35rem 0.7rem;
   border: 1px solid var(--line);
   border-radius: var(--r);
   color: var(--text);
   font-size: 0.8rem;
+  line-height: 1.55;
   font-weight: 600;
   letter-spacing: 0.02em;
   background: rgba(255, 255, 255, 0.55); /* taste-skill-ignore — sign-in chip */
