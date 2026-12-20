@@ -40,7 +40,9 @@
       e.preventDefault();
       const contact = form.contact.value.trim();
       const err = document.getElementById('formError');
+      const errPdn = document.getElementById('formPdnError');
       const ok = document.getElementById('formOk');
+      const pdn = document.getElementById('fPdn');
       if (!contact) {
         err.hidden = false;
         ok.hidden = true;
@@ -48,6 +50,13 @@
         return;
       }
       err.hidden = true;
+      if (pdn && !pdn.checked) {
+        if (errPdn) errPdn.hidden = false;
+        ok.hidden = true;
+        pdn.focus();
+        return;
+      }
+      if (errPdn) errPdn.hidden = true;
       ok.hidden = false;
       form.reset();
     });

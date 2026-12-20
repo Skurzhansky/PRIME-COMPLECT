@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="assets/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -22,11 +22,10 @@
     </a>
     <nav class="headnav" aria-label="Основная навигация">
       <a href="catalog.html" data-i18n="nav.catalog">Каталог</a>
-      <a href="#services" data-i18n="nav.services">Услуги</a>
-      <a href="services/investicii.html" data-i18n="nav.invest">Инвестиции</a>
-      <a href="#brand" data-i18n="nav.brand">О бренде</a>
-      <a href="#process" data-i18n="nav.terms">Условия работы</a>
-      <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+      <a href="projects.html" data-i18n="nav.projects">Проекты</a>
+      <a href="brands.html" data-i18n="nav.brands">Бренды</a>
+      <a href="journal.html" data-i18n="nav.journal">Журнал</a>
+      <a href="index.html#contact" data-i18n="nav.contacts">Контакты</a>
     </nav>
     <div class="headside">
       <a class="headlink" href="cabinet.html#favs" data-i18n="nav.favs">Избранное</a>
@@ -47,12 +46,14 @@
       <canvas class="hero-dust" id="heroDust" aria-hidden="true"></canvas>
     </div>
     <div class="hero-in">
-      <h1 class="hero-title" data-i18n="hero.title">Премиальная итальянская мебель</h1>
-      <p class="hero-sub" data-i18n="hero.sub">Официальный дилер премиальных марок мебели: подбираем, производим на фабрике и доставляем в ваш интерьер — от одного дивана до полной комплектации дома или отеля.</p>
+      <h1 class="hero-title" data-i18n="hero.title">Интерьеры уровня премиальных брендов</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Бюро комплектации интерьеров под ключ: мебель в стиле Baxter, Minotti, Poliform — фабричное исполнение по референсу и экономия 40–60% от цен шоурумов.</p>
       <div class="hero-cta">
         <a class="btn" href="#contact" data-i18n="hero.cta">Рассчитать стоимость проекта</a>
         <a class="btn btn-ghost" href="catalog.html" data-i18n="hero.catalog">Каталог</a>
       </div>
+      <div class="hub-line"><span>Дубай</span><span>Москва</span><span>Европа</span></div>
+      <p class="hero-note" data-i18n="hero.note">Позиции каталога — фабричные аналоги и исполнение по референсу; не являются продукцией упомянутых марок.</p>
     </div>
   </section>
 
@@ -79,9 +80,9 @@
   </section>
 
   <!-- Catalogue -->
-  <section class="sec" id="catalog">
+  <section class="sec lt" id="catalog">
     <div class="sec-head">
-      <h2 class="sec-title" data-i18n="cat.title">Каталог по комнатам</h2>
+      <h2 class="sec-title" data-i18n="cat.title">Каталог по помещениям</h2>
       <p class="sec-text" data-i18n="cat.text">Весь модельный ряд лучших ателье Италии — для частных интерьеров и контрактных проектов. Выберите раздел, чтобы получить спецификацию.</p>
     </div>
     <div class="cats">
@@ -158,6 +159,49 @@
     </div>
   </section>
 
+  <!-- Projects -->
+  <section class="sec lt" id="projects">
+    <div class="sec-head">
+      <h2 class="sec-title" data-i18n="pj.title">Реализованные проекты</h2>
+      <p class="sec-text" data-i18n="pj.text">Кейсы с цифрами: объект, локация, состав комплектации и экономия.</p>
+    </div>
+    <div class="casegrid">
+      <a class="case" href="projects.html">
+        <span class="case-img"><img src="assets/prod-10.jpg" alt="" loading="lazy" decoding="async"></span>
+        <span class="case-name" data-i18n="pj.c1n">Вилла на Palm Jumeirah</span>
+        <span class="case-meta" data-i18n="pj.c1m">Дубай · полная комплектация</span>
+        <span class="case-stats">
+          <span class="case-stat"><b>46</b><span data-i18n="pj.pos">позиций</span></span>
+          <span class="case-stat"><b>54%</b><span data-i18n="pj.save">экономия</span></span>
+        </span>
+        <span class="case-text" data-i18n="pj.c1t">Гостиная, столовая и три спальни — 46 позиций в стиле Minotti и Baxter. Смета шоурума 4,1 млн ₽ — поставили за 1,9 млн ₽.</span>
+        <span class="case-link" data-i18n="pj.link">Подробнее</span>
+      </a>
+      <a class="case" href="projects.html">
+        <span class="case-img"><img src="assets/svc-dizayn-3.jpg" alt="" loading="lazy" decoding="async"></span>
+        <span class="case-name" data-i18n="pj.c2n">Пентхаус на Патриарших</span>
+        <span class="case-meta" data-i18n="pj.c2m">Москва · гостиная и кабинет</span>
+        <span class="case-stats">
+          <span class="case-stat"><b>18</b><span data-i18n="pj.pos">позиций</span></span>
+          <span class="case-stat"><b>52%</b><span data-i18n="pj.save">экономия</span></span>
+        </span>
+        <span class="case-text" data-i18n="pj.c2t">Диванная группа, библиотека и свет — 18 позиций. Экономия к локальной смете 52%, срок 9 недель с ОТК до отгрузки.</span>
+        <span class="case-link" data-i18n="pj.link">Подробнее</span>
+      </a>
+      <a class="case" href="projects.html">
+        <span class="case-img"><img src="assets/svc-biznes.jpg" alt="" loading="lazy" decoding="async"></span>
+        <span class="case-name" data-i18n="pj.c3n">Ресторан в Дубай Марина</span>
+        <span class="case-meta" data-i18n="pj.c3m">Дубай · HoReCa, 120 посадок</span>
+        <span class="case-stats">
+          <span class="case-stat"><b>134</b><span data-i18n="pj.pos">позиций</span></span>
+          <span class="case-stat"><b>44%</b><span data-i18n="pj.save">экономия</span></span>
+        </span>
+        <span class="case-text" data-i18n="pj.c3t">Контрактные стулья и столы с усиленными каркасами — 134 позиции двумя партиями. Экономия 44% к тендерной смете.</span>
+        <span class="case-link" data-i18n="pj.link">Подробнее</span>
+      </a>
+    </div>
+  </section>
+
   <!-- Process -->
   <section class="sec" id="process">
     <div class="sec-head">
@@ -211,14 +255,14 @@
         <img src="assets/cat-terrace.jpg" alt="Вилла в Тоскане — родина наших фабрик" loading="lazy" decoding="async">
       </div>
       <div class="brand-txt">
-        <h2 class="sec-title" data-i18n="brand.title">Наши бренды — лучшие ателье Италии</h2>
+        <h2 class="sec-title" data-i18n="brand.title">В стиле Baxter, Minotti, Poliform</h2>
         <p class="sec-text" data-i18n="brand.text">Семейная фабрика работает с 1987 года: буковые каркасы, мрамор Carrara, стекло Murano и брашированная латунь. Каждая модель доступна в нестандартных размерах и любой отделке из фабричной библиотеки.</p>
         <div class="brand-stats">
-          <div class="bstat"><p class="bstat-num">38</p><p class="bstat-cap" data-i18n="brand.s1">лет производства</p></div>
-          <div class="bstat"><p class="bstat-num">340</p><p class="bstat-cap" data-i18n="brand.s2">моделей в каталоге</p></div>
-          <div class="bstat"><p class="bstat-num">120+</p><p class="bstat-cap" data-i18n="brand.s3">тканей и отделок</p></div>
+          <div class="bstat"><p class="bstat-num">40–60%</p><p class="bstat-cap" data-i18n="brand.s1">экономия от цен шоурумов</p></div>
+          <div class="bstat"><p class="bstat-num">3</p><p class="bstat-cap" data-i18n="brand.s2">хаба: Дубай · Москва · Европа</p></div>
+          <div class="bstat"><p class="bstat-num">100%</p><p class="bstat-cap" data-i18n="brand.s3">изделий проходит личный ОТК</p></div>
         </div>
-        <a class="textlink" href="#contact" data-i18n="brand.link">Запросить каталог</a>
+        <a class="textlink" href="brands.html" data-i18n="brand.link">Подробнее о фабриках</a>
       </div>
     </div>
   </section>
@@ -226,7 +270,7 @@
   <!-- Testimonials / reach -->
   <section class="sec" id="reviews">
     <div class="sec-head">
-      <h2 class="sec-title" data-i18n="rev.title">Работаем по всему миру</h2>
+      <h2 class="sec-title" data-i18n="rev.title">Дубай · Москва · Европа</h2>
       <p class="sec-text" data-i18n="rev.text">Доставили мебель клиентам в 24 странах — от квартир до гостиниц на 120 номеров.</p>
     </div>
     <div class="revs">
@@ -270,6 +314,15 @@
           <label for="fMsg" data-i18n="form.msg">Сообщение <span class="opt" data-i18n="form.opt">необязательно</span></label>
           <textarea id="fMsg" name="message" rows="3" data-i18n-ph="form.msgph" placeholder="Комната, стиль, примерный бюджет"></textarea>
         </div>
+        <div class="field">
+          <label for="fFile" data-i18n="form.file">Проект или ТЗ <span class="opt" data-i18n="form.opt">необязательно</span></label>
+          <input id="fFile" name="project" type="text" data-i18n-ph="form.fileph" placeholder="Ссылка на проект/ТЗ">
+        </div>
+        <label class="form-pdn">
+          <input type="checkbox" id="fPdn" required>
+          <span><span data-i18n="form.pdn">Соглашаюсь с обработкой персональных данных — </span><a href="privacy.html" data-i18n="form.pdnl">политика конфиденциальности</a></span>
+        </label>
+        <p class="form-error" id="formPdnError" role="alert" hidden data-i18n="form.error-pdn">Подтвердите согласие на обработку данных</p>
         <p class="form-error" id="formError" role="alert" hidden data-i18n="form.error">Укажите, как с вами связаться</p>
         <p class="form-ok" id="formOk" role="status" hidden data-i18n="form.ok">Заявка отправлена — менеджер свяжется с вами</p>
         <button class="btn" type="submit" data-i18n="form.send">Отправить заявку</button>
@@ -303,6 +356,10 @@
         <summary data-i18n="faq.5q">Что с оплатой и гарантией?</summary>
         <p data-i18n="faq.5a">Оплата поэтапная: депозит 50% на запуск производства и остаток после контроля качества. На всю мебель действует гарантия фабрики.</p>
       </details>
+      <details>
+        <summary data-i18n="faq.6q">Это оригинальные товары брендов?</summary>
+        <p data-i18n="faq.6a">Нет — и мы честно об этом говорим. Позиции «в стиле брендов» изготавливают контрактные фабрики по референсу; мы не официальный дилер марок и не продаём их продукцию.</p>
+      </details>
     </div>
   </section>
 
@@ -312,15 +369,17 @@
   <div class="foot-in">
     <div class="foot-brand">
       <img src="assets/logo-block.png" alt="Prime Complect" class="foot-mark">
-      <p class="foot-tag" data-i18n="foot.tag">Премиальная мебель из Италии · лучшие ателье и фабрики</p>
+      <p class="foot-tag" data-i18n="foot.tag">Бюро комплектации интерьеров под ключ</p>
+      <p class="foot-hub">Дубай · Москва · Европа</p>
     </div>
     <div class="foot-col">
       <p class="foot-h" data-i18n="foot.nav">Разделы</p>
       <a href="catalog.html" data-i18n="nav.catalog">Каталог</a>
-      <a href="#services" data-i18n="nav.services">Услуги</a>
-      <a href="services/investicii.html" data-i18n="nav.invest">Инвестиции</a>
-      <a href="#process" data-i18n="nav.terms">Условия работы</a>
-      <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+      <a href="projects.html" data-i18n="nav.projects">Проекты</a>
+      <a href="brands.html" data-i18n="nav.brands">Бренды</a>
+      <a href="journal.html" data-i18n="nav.journal">Журнал</a>
+      <a href="sale.html" data-i18n="sale.title">Распродажа</a>
+      <a href="privacy.html" data-i18n="form.pdnl">Конфиденциальность</a>
     </div>
     <div class="foot-col">
       <p class="foot-h" data-i18n="foot.cab">Кабинет</p>
