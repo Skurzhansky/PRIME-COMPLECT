@@ -11,8 +11,4 @@
 .head.solid { background: rgba(255, 255, 255, 0.92); }
 .cab-top { background: rgba(255, 255, 255, 0.97); }
 .hsign { background: rgba(255, 255, 255, 0.55); /* taste-skill-ignore — sign-in chip */ }
-.has-hero .foot {
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.78) 55%, rgba(255, 255, 255, 0.72) 100%), /* taste-skill-ignore — white veil over photo */
-    url("../assets/cat-terrace.webp") center 62% / cover no-repeat;
-}
+.has-hero .foot { background: var(--bg-soft); }

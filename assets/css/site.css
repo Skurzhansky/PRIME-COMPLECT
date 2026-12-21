@@ -1614,8 +1614,4 @@ html[data-theme="v2"], html[data-theme="v2"] .lt {
 html[data-theme="v2"] .head.solid { background: rgba(255, 255, 255, 0.92); }
 html[data-theme="v2"] .cab-top { background: rgba(255, 255, 255, 0.97); }
 html[data-theme="v2"] .hsign { background: rgba(255, 255, 255, 0.55); }
-html[data-theme="v2"] .has-hero .foot {
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.78) 55%, rgba(255, 255, 255, 0.72) 100%), /* taste-skill-ignore — white veil over photo */
-    url("../cat-terrace.webp") center 62% / cover no-repeat;
-}
+html[data-theme="v2"] .has-hero .foot { background: var(--bg-soft); }
