@@ -1587,7 +1587,7 @@ h1, h2, h3, h4,
 /* ---------- theme variant switcher ---------- */
 .vsw { display: flex; gap: 0.3rem; }
 .vsw-b {
-  width: 26px; height: 26px; border: 1px solid var(--line); border-radius: var(--r);
+  width: 26px; height: 26px; border: 1px solid var(--line); /* taste-skill-ignore — variant chip */ border-radius: var(--r);
   background: none; color: var(--muted); font-family: inherit; font-size: 0.75rem;
   font-weight: 600; cursor: pointer;
   display: flex; align-items: center; justify-content: center;
