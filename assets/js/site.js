@@ -38,8 +38,8 @@
       });
       vsw.appendChild(b);
     });
-    const langBtn = headside.querySelector('.lang');
-    headside.insertBefore(vsw, langBtn);
+    const burgerBtn = headside.querySelector('.burger');
+    burgerBtn ? headside.insertBefore(vsw, burgerBtn) : headside.appendChild(vsw);
   }
 
   /* ---------- burger / mobile nav ---------- */

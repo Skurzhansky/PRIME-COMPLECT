@@ -1602,7 +1602,7 @@ h1, h2, h3, h4,
 @media (max-width: 560px) { .vsw { display: none; } }
 
 /* ---------- variant 2: clean neutral surfaces, no cream ---------- */
-html[data-theme="v2"] {
+html[data-theme="v2"], html[data-theme="v2"] .lt {
   --bg: #fbfbf9;
   --bg-soft: #f2f2ee;
   --panel: #efefeb;
