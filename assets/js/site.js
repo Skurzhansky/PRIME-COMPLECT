@@ -2,6 +2,46 @@
 (function () {
   'use strict';
 
+  /* ---------- theme variant switcher (1/2/3 in header) ---------- */
+  const THEME_KEYS = { '1': '', '2': 'v2' };
+  const tq = new URLSearchParams(location.search).get('theme');
+  let curTheme = tq && THEME_KEYS[tq] !== undefined ? THEME_KEYS[tq]
+    : (localStorage.getItem('pc-theme') || '');
+  const applyTheme = v => {
+    if (v) document.documentElement.dataset.theme = v;
+    else document.documentElement.removeAttribute('data-theme');
+  };
+  applyTheme(curTheme);
+  const headside = document.querySelector('.headside');
+  if (headside) {
+    const label = (window.PC && PC.t) ? PC.t('vsw.hint') : 'Вариант оформления';
+    const vsw = document.createElement('div');
+    vsw.className = 'vsw';
+    const defs = [['1', ''], ['2', 'v2'], ['3', null]];
+    defs.forEach(([n, v]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'vsw-b';
+      b.textContent = n;
+      b.setAttribute('aria-label', `${label} ${n}`);
+      if (v === null) { b.disabled = true; b.title = '…'; }
+      if (v === curTheme) b.classList.add('on');
+      b.addEventListener('click', () => {
+        if (v === null || v === curTheme) return;
+        curTheme = v;
+        applyTheme(v);
+        localStorage.setItem('pc-theme', v);
+        vsw.querySelectorAll('.vsw-b').forEach((x, i) => x.classList.toggle('on', defs[i][1] === v));
+        const u = new URL(location.href);
+        v ? u.searchParams.set('theme', '2') : u.searchParams.delete('theme');
+        history.replaceState(null, '', u);
+      });
+      vsw.appendChild(b);
+    });
+    const langBtn = headside.querySelector('.lang');
+    headside.insertBefore(vsw, langBtn);
+  }
+
   /* ---------- burger / mobile nav ---------- */
   const burger = document.getElementById('burger');
   const nav = document.querySelector('.headnav');

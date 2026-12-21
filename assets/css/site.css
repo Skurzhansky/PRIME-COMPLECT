@@ -1583,3 +1583,39 @@ h1, h2, h3, h4,
 @media (max-width: 620px) {
   .casegrid, .jrgrid { grid-template-columns: 1fr; }
 }
+
+/* ---------- theme variant switcher ---------- */
+.vsw { display: flex; gap: 0.3rem; }
+.vsw-b {
+  width: 26px; height: 26px; border: 1px solid var(--line); border-radius: var(--r);
+  background: none; color: var(--muted); font-family: inherit; font-size: 0.75rem;
+  font-weight: 600; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: color 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+.vsw-b:hover { border-color: var(--gold); color: var(--gold); }
+.vsw-b.on { border-color: var(--gold); color: var(--gold-hi); }
+.vsw-b:disabled { opacity: 0.35; cursor: default; }
+.has-hero .head:not(.solid) .vsw-b { color: rgba(234, 232, 226, 0.7); border-color: rgba(234, 232, 226, 0.35); }
+.has-hero .head:not(.solid) .vsw-b:hover { border-color: #e8cf9a; color: #e8cf9a; }
+.has-hero .head:not(.solid) .vsw-b.on { border-color: #e8cf9a; color: #e8cf9a; }
+@media (max-width: 560px) { .vsw { display: none; } }
+
+/* ---------- variant 2: clean neutral surfaces, no cream ---------- */
+html[data-theme="v2"] {
+  --bg: #fbfbf9;
+  --bg-soft: #f2f2ee;
+  --panel: #efefeb;
+  --line: rgba(40, 40, 36, 0.2);
+  --line-soft: rgba(40, 40, 36, 0.1);
+  --muted: #63615b;
+  --muted-2: #8b8a83;
+}
+html[data-theme="v2"] .head.solid { background: rgba(251, 251, 249, 0.92); }
+html[data-theme="v2"] .cab-top { background: rgba(251, 251, 249, 0.97); }
+html[data-theme="v2"] .hsign { background: rgba(244, 244, 240, 0.65); }
+html[data-theme="v2"] .has-hero .foot {
+  background:
+    linear-gradient(180deg, rgba(251, 251, 249, 0.9) 0%, rgba(242, 242, 238, 0.78) 55%, rgba(242, 242, 238, 0.72) 100%), /* taste-skill-ignore — neutral veil over photo */
+    url("../cat-terrace.webp") center 62% / cover no-repeat;
+}
