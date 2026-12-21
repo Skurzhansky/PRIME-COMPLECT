@@ -1603,19 +1603,19 @@ h1, h2, h3, h4,
 
 /* ---------- variant 2: clean neutral surfaces, no cream ---------- */
 html[data-theme="v2"], html[data-theme="v2"] .lt {
-  --bg: #fbfbf9;
-  --bg-soft: #f2f2ee;
-  --panel: #efefeb;
-  --line: rgba(40, 40, 36, 0.2);
-  --line-soft: rgba(40, 40, 36, 0.1);
+  --bg: #ffffff;
+  --bg-soft: #ffffff;
+  --panel: #ffffff;
+  --line: rgba(40, 40, 36, 0.18);
+  --line-soft: rgba(40, 40, 36, 0.09);
   --muted: #63615b;
   --muted-2: #8b8a83;
 }
-html[data-theme="v2"] .head.solid { background: rgba(251, 251, 249, 0.92); }
-html[data-theme="v2"] .cab-top { background: rgba(251, 251, 249, 0.97); }
-html[data-theme="v2"] .hsign { background: rgba(244, 244, 240, 0.65); }
+html[data-theme="v2"] .head.solid { background: rgba(255, 255, 255, 0.92); }
+html[data-theme="v2"] .cab-top { background: rgba(255, 255, 255, 0.97); }
+html[data-theme="v2"] .hsign { background: rgba(255, 255, 255, 0.55); }
 html[data-theme="v2"] .has-hero .foot {
   background:
-    linear-gradient(180deg, rgba(251, 251, 249, 0.9) 0%, rgba(242, 242, 238, 0.78) 55%, rgba(242, 242, 238, 0.72) 100%), /* taste-skill-ignore — neutral veil over photo */
+    linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.78) 55%, rgba(255, 255, 255, 0.72) 100%), /* taste-skill-ignore — white veil over photo */
     url("../cat-terrace.webp") center 62% / cover no-repeat;
 }
