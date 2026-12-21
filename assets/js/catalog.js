@@ -17,6 +17,7 @@
     if (i >= 0) f.splice(i, 1); else f.push(id);
     localStorage.setItem(FAV_KEY, JSON.stringify(f));
   }
+  const A = window.PC_ASSETS || 'assets/';
   const RATES = { rub: { k: 1, s: '₽' }, aed: { k: 0.042, s: 'AED' }, eur: { k: 0.0095, s: '€' } };
   const cur = () => localStorage.getItem('pc-cur') || 'rub';
   function priceFmt(v) {
@@ -47,7 +48,7 @@
     const fav = favs().includes(p.id) ? ' on' : '';
     return `<article class="pcard">
       <a class="pcard-img" href="product.html?id=${p.id}">
-        <img src="assets/${p.img}" alt="${name}" loading="lazy" decoding="async" style="object-position:${p.pos || '50% 50%'}">
+        <img src="${A}${p.img}" alt="${name}" loading="lazy" decoding="async" style="object-position:${p.pos || '50% 50%'}">
         ${badge}${st}
       </a>
       <button class="pcard-fav${fav}" type="button" data-fav="${p.id}" aria-label="${t('ct.fav')}">
@@ -88,7 +89,7 @@
         <span>${name}</span>
       </nav>
       <div class="prod">
-        <div class="prod-photo"><img src="assets/${p.img}" alt="${name}" style="object-position:${p.pos || '50% 50%'}">${badge}</div>
+        <div class="prod-photo"><img src="${A}${p.img}" alt="${name}" style="object-position:${p.pos || '50% 50%'}">${badge}</div>
         <div class="prod-info">
           <h1 class="prod-name">${name}</h1>
           <p class="prod-art">${t('prod.art')} PC-${p.id.toUpperCase()} ${stPill}</p>
@@ -157,7 +158,7 @@
       <div class="show-grid">${CATS.map((c, i) => {
         const n = ALL.filter(p => p.cat === c.id).length;
         return `<a class="show-tile${i < 2 ? ' big' : ''}" href="catalog.html?cat=${c.id}">
-          <span class="show-img"><img src="assets/${c.img}" alt="${cName(c)}" loading="lazy" decoding="async"></span>
+          <span class="show-img"><img src="${A}${c.img}" alt="${cName(c)}" loading="lazy" decoding="async"></span>
           <span class="show-name">${cName(c)}<span class="show-n">${n} ${t('ct.items')}</span></span>
         </a>`;
       }).join('')}</div>
@@ -175,7 +176,7 @@
           const im = subImg(cat, s[0]);
           const n = ALL.filter(p => p.cat === cat && p.sub === s[0]).length;
           return `<a class="ct-tile" href="catalog.html?cat=${cat}&sub=${s[0]}">
-            <span class="ct-tile-img"><img src="assets/${im.img}" alt="" loading="lazy" style="object-position:${im.pos}"></span>
+            <span class="ct-tile-img"><img src="${A}${im.img}" alt="" loading="lazy" style="object-position:${im.pos}"></span>
             <span class="ct-tile-name">${sName(s)}</span>
             <span class="ct-tile-n">${n}</span>
           </a>`;
