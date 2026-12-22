@@ -5,6 +5,8 @@
   const dict = {
     ru: {
       'nav.catalog': 'Каталог',
+      'v3.navStock': 'Мебель в наличии',
+      'v3.heroCta': 'Перейти в каталог',
       'nav.services': 'Услуги',
       'nav.brand': 'О бренде',
       'nav.terms': 'Условия работы',
@@ -371,6 +373,8 @@
 
     en: {
       'nav.catalog': 'Catalogue',
+      'v3.navStock': 'In-stock furniture',
+      'v3.heroCta': 'Browse catalogue',
       'nav.services': 'Services',
       'nav.brand': 'About the brand',
       'nav.terms': 'How we work',
