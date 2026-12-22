@@ -3,22 +3,34 @@
   'use strict';
 
   /* ---------- theme variant switcher (1/2/3 in header) ---------- */
-  const THEME_KEYS = { '1': '', '2': 'v2' };
+  const THEME_KEYS = { '1': '', '2': 'v2', '3': 'v3' };
   const tq = new URLSearchParams(location.search).get('theme');
-  let curTheme = tq && THEME_KEYS[tq] !== undefined ? THEME_KEYS[tq]
-    : (localStorage.getItem('pc-theme') || '');
-  /* variant 2 uses a brighter slide set */
-  const V2_HERO = ['svc-biznes.webp', 'prod-10.webp', 'cat-terrace.webp', 'prod-3.webp', 'svc-tury-2.webp'];
+  let curTheme = window.PC_PIN_THEME !== undefined ? window.PC_PIN_THEME
+    : (tq && THEME_KEYS[tq] !== undefined ? THEME_KEYS[tq]
+    : (localStorage.getItem('pc-theme') || ''));
+  /* theme-specific slide sets */
+  const THEME_HERO = {
+    v2: ['svc-biznes.webp', 'prod-10.webp', 'cat-terrace.webp', 'prod-3.webp', 'svc-tury-2.webp'],
+    v3: ['snow-house.webp', 'snow-window.webp', 'snow-hotel.webp', 'cat-kitchen.webp', 'prod-7.webp'],
+  };
   const heroImgs = document.querySelectorAll('.hs');
   heroImgs.forEach(im => { im.dataset.v1 = im.getAttribute('src'); });
+  /* v3 mirrors flat-interiors structure: catalogue straight after hero */
+  const advSec = document.querySelector('.adv');
+  const catalogSec = document.getElementById('catalog');
   const applyTheme = v => {
     if (v) document.documentElement.dataset.theme = v;
     else document.documentElement.removeAttribute('data-theme');
+    const set = THEME_HERO[v];
     heroImgs.forEach((im, i) => {
       const base = im.dataset.v1;
       const prefix = base.slice(0, base.lastIndexOf('/') + 1);
-      im.src = (v === 'v2' && V2_HERO[i]) ? prefix + V2_HERO[i] : base;
+      im.src = (set && set[i]) ? prefix + set[i] : base;
     });
+    if (advSec && catalogSec) {
+      if (v === 'v3') advSec.before(catalogSec);
+      else catalogSec.before(advSec);
+    }
   };
   applyTheme(curTheme);
   const headside = document.querySelector('.headside');
@@ -26,7 +38,7 @@
     const label = (window.PC && PC.t) ? PC.t('vsw.hint') : 'Вариант оформления';
     const vsw = document.createElement('div');
     vsw.className = 'vsw';
-    const defs = [['1', ''], ['2', 'v2'], ['3', null]];
+    const defs = [['1', ''], ['2', 'v2'], ['3', 'v3']];
     defs.forEach(([n, v]) => {
       const b = document.createElement('button');
       b.type = 'button';

@@ -1602,7 +1602,8 @@ h1, h2, h3, h4,
 @media (max-width: 560px) { .vsw { display: none; } }
 
 /* ---------- variant 2: clean neutral surfaces, no cream ---------- */
-html[data-theme="v2"], html[data-theme="v2"] .lt {
+html[data-theme="v2"], html[data-theme="v3"],
+html[data-theme="v2"] .lt, html[data-theme="v3"] .lt {
   --bg: #ffffff;
   --bg-soft: #ffffff;
   --panel: #ffffff;
@@ -1612,29 +1613,29 @@ html[data-theme="v2"], html[data-theme="v2"] .lt {
   --muted-2: #8b8a83;
   --grad-photo-hero: none;
 }
-html[data-theme="v2"] .head.solid { background: rgba(255, 255, 255, 0.92); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .headnav a { color: rgba(43, 36, 23, 0.8); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .headnav a:hover { color: var(--gold-hi); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .brand-name { color: var(--gold-hi); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .hicon { color: rgba(43, 36, 23, 0.75); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .hicon:hover { color: var(--gold-hi); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .hsign { color: var(--text); border-color: rgba(43, 36, 23, 0.3); background: rgba(255, 255, 255, 0.45); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .hsign:hover { border-color: var(--gold); color: var(--gold-hi); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .lang { color: var(--gold); border-color: rgba(43, 36, 23, 0.3); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .vsw-b { color: rgba(43, 36, 23, 0.7); border-color: rgba(43, 36, 23, 0.3); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .vsw-b:hover,
-html[data-theme="v2"] .has-hero .head:not(.solid) .vsw-b.on { border-color: var(--gold); color: var(--gold-hi); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .burger span { background: var(--gold); }
-html[data-theme="v2"] .has-hero .head:not(.solid) .burger { border-color: rgba(43, 36, 23, 0.3); }
-html[data-theme="v2"] .hero-bg::after {
+html[data-theme="v2"], html[data-theme="v3"] .head.solid { background: rgba(255, 255, 255, 0.92); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .headnav a { color: rgba(43, 36, 23, 0.8); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .headnav a:hover { color: var(--gold-hi); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .brand-name { color: var(--gold-hi); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .hicon { color: rgba(43, 36, 23, 0.75); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .hicon:hover { color: var(--gold-hi); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .hsign { color: var(--text); border-color: rgba(43, 36, 23, 0.3); background: rgba(255, 255, 255, 0.45); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .hsign:hover { border-color: var(--gold); color: var(--gold-hi); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .lang { color: var(--gold); border-color: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .vsw-b { color: rgba(43, 36, 23, 0.7); border-color: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .vsw-b:hover,
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .vsw-b.on { border-color: var(--gold); color: var(--gold-hi); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .burger span { background: var(--gold); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .head:not(.solid) .burger { border-color: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"], html[data-theme="v3"] .hero-bg::after {
   content: "";
   background: rgba(255, 255, 255, 0.75); /* taste-skill-ignore — flat white veil over photo */
 }
-html[data-theme="v2"] .hero-rays, html[data-theme="v2"] .hero-dust { display: none; }
-html[data-theme="v2"] .hero-title { color: var(--gold-hi); }
-html[data-theme="v2"] .hero-note { color: rgba(43, 36, 23, 0.55); }
-html[data-theme="v2"] .hero-dots button { background: rgba(43, 36, 23, 0.3); }
-html[data-theme="v2"] .hero-dots button.on { background: var(--gold-hi); }
-html[data-theme="v2"] .cab-top { background: rgba(255, 255, 255, 0.97); }
-html[data-theme="v2"] .hsign { background: rgba(255, 255, 255, 0.55); }
-html[data-theme="v2"] .has-hero .foot { background: var(--bg-soft); }
+html[data-theme="v2"], html[data-theme="v3"] .hero-rays, html[data-theme="v2"], html[data-theme="v3"] .hero-dust { display: none; }
+html[data-theme="v2"], html[data-theme="v3"] .hero-title { color: var(--gold-hi); }
+html[data-theme="v2"], html[data-theme="v3"] .hero-note { color: rgba(43, 36, 23, 0.55); }
+html[data-theme="v2"], html[data-theme="v3"] .hero-dots button { background: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"], html[data-theme="v3"] .hero-dots button.on { background: var(--gold-hi); }
+html[data-theme="v2"], html[data-theme="v3"] .cab-top { background: rgba(255, 255, 255, 0.97); }
+html[data-theme="v2"], html[data-theme="v3"] .hsign { background: rgba(255, 255, 255, 0.55); }
+html[data-theme="v2"], html[data-theme="v3"] .has-hero .foot { background: var(--bg-soft); }
