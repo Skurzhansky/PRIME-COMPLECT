@@ -1610,9 +1610,26 @@ html[data-theme="v2"], html[data-theme="v2"] .lt {
   --line-soft: rgba(40, 40, 36, 0.09);
   --muted: #63615b;
   --muted-2: #8b8a83;
-  --grad-photo-hero: sepia(0.3) saturate(1.0) brightness(0.55) contrast(1.0);
+  --grad-photo-hero: sepia(0.15) saturate(1.0) brightness(0.98) contrast(1.0);
 }
 html[data-theme="v2"] .head.solid { background: rgba(255, 255, 255, 0.92); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .headnav a { color: rgba(43, 36, 23, 0.8); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .headnav a:hover { color: var(--gold-hi); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .brand-name { color: var(--gold-hi); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .hicon { color: rgba(43, 36, 23, 0.75); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .hicon:hover { color: var(--gold-hi); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .hsign { color: var(--text); border-color: rgba(43, 36, 23, 0.3); background: rgba(255, 255, 255, 0.45); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .hsign:hover { border-color: var(--gold); color: var(--gold-hi); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .lang { color: var(--gold); border-color: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .vsw-b { color: rgba(43, 36, 23, 0.7); border-color: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .vsw-b:hover,
+html[data-theme="v2"] .has-hero .head:not(.solid) .vsw-b.on { border-color: var(--gold); color: var(--gold-hi); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .burger span { background: var(--gold); }
+html[data-theme="v2"] .has-hero .head:not(.solid) .burger { border-color: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"] .hero-title { color: var(--gold-hi); }
+html[data-theme="v2"] .hero-note { color: rgba(43, 36, 23, 0.55); }
+html[data-theme="v2"] .hero-dots button { background: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"] .hero-dots button.on { background: var(--gold-hi); }
 html[data-theme="v2"] .cab-top { background: rgba(255, 255, 255, 0.97); }
 html[data-theme="v2"] .hsign { background: rgba(255, 255, 255, 0.55); }
 html[data-theme="v2"] .has-hero .foot { background: var(--bg-soft); }
