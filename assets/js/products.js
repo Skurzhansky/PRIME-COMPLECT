@@ -47,6 +47,12 @@ window.PC_CATS = [
     groups: [
       { ru: 'Проекты', en: 'Projects', subs: [ ['lobby','Лобби и ресепшн','Lobby & reception'], ['restaurant','Рестораны','Restaurants'], ['office','Офисы','Offices'] ] },
     ] },
+  { id: 'panels',   ru: 'Панели и отделка',   en: 'Panels & millwork',   img: 'design-for-an-interior-wall-decoration-of.webp',
+    links: [ ['veneer','Панели из шпона','Veneer panels'], ['slats','Рейки на стену','Wall slats'], ['boiserie','Буазери классические','Classic boiserie'], ['mouldings','Карнизы и плинтусы','Cornices & skirting'] ],
+    groups: [
+      { ru: 'Стеновые панели', en: 'Wall panels', subs: [ ['veneer','Шпонированные панели','Veneer panels'], ['boiserie','Буазери','Boiserie'] ] },
+      { ru: 'Рейки и профили', en: 'Slats & mouldings', subs: [ ['slats','Рейки','Slats'], ['mouldings','Молдинги и профили','Mouldings & profiles'] ] },
+    ] },
 ];
 
 /* flat list of subcategories per category */
@@ -77,6 +83,7 @@ const PC_ATTR_MAP = {
   v1:{mat:'marble'}, v2:{mat:'marble'}, v3:{mat:'metal'}, v4:{mat:'marble'}, v5:{mat:'glass'},
   k1:{mat:'wood'}, k2:{mat:'wood'}, k3:{mat:'marble'}, k4:{seats:1,mat:'leather'}, k5:{seats:1,mat:'textile'},
   o1:{seats:4,mat:'leather'}, o2:{mat:'wood'}, o3:{seats:1,mat:'textile'}, o4:{seats:3,mat:'textile'}, o5:{seats:1,mat:'leather'}, o6:{seats:8,mat:'wood'},
+  p1:{mat:'wood'}, p2:{mat:'wood'}, p3:{mat:'wood'}, p4:{mat:'wood'}, p5:{mat:'wood'}, p6:{mat:'wood'},
 };
 
 /* pos — object-position crop so one photo yields several distinct card views */
@@ -145,6 +152,14 @@ window.PC_PRODUCTS = [
   { id:'o4', st:'ref', cat:'business', sub:'restaurant',ru:'Диван для ресторана Nido',en:'Nido restaurant sofa',     price:298400, img:'prod-10.webp', pos:'50% 55%' },
   { id:'o5', st:'order', cat:'business', sub:'office',    ru:'Кресло рабочее Doge',    en:'Doge office chair',         price:156300, img:'prod-4.webp', pos:'50% 60%' },
   { id:'o6', st:'order', cat:'business', sub:'office',    ru:'Стол переговоров Tavolo', en:'Tavolo meeting table',     price:398700, img:'prod-10.webp', pos:'82% 68%', badge:'new' },
+
+  /* ---------- panels & millwork ---------- */
+  { id:'p1', st:'ref', cat:'panels', sub:'veneer',   ru:'Стеновая панель Pannello Noce', en:'Pannello Noce wall panel',   price:95400, img:'design-for-the-elevation-of-a-wall.webp', pos:'50% 45%', badge:'new' },
+  { id:'p2', st:'order', cat:'panels', sub:'veneer',  ru:'Панели шпон Palazzo',          en:'Palazzo veneer panels',      price:128700, old:152300, img:'design-for-an-interior-wall.webp', pos:'50% 40%' },
+  { id:'p3', st:'ref', cat:'panels', sub:'boiserie', ru:'Буазери Boiserie Classica',   en:'Boiserie Classica',          price:182000, img:'design-for-an-interior-wall-decoration-of.webp', pos:'50% 45%' },
+  { id:'p4', st:'order', cat:'panels', sub:'boiserie', ru:'Буазери con Specchio',        en:'Boiserie with mirror',       price:145300, img:'design-for-the-elevation-of-a-palace.webp', pos:'50% 40%' },
+  { id:'p5', st:'stock', cat:'panels', sub:'slats',    ru:'Рейки Slat Rovere',           en:'Slat Rovere wall slats',     price:38400, img:'palazzo-spada-capodiferro-right-half-elevation-details.webp', pos:'50% 45%' },
+  { id:'p6', st:'order', cat:'panels', sub:'mouldings',ru:'Карнизы и молдинги Cornice',  en:'Cornice mouldings set',      price:29600, old:34200, img:'design-for-the-elevation-of-a-palace.webp', pos:'50% 75%' },
 ];
 
 window.PC_PRODUCTS.forEach(p => Object.assign(p, PC_ATTR_MAP[p.id] || {}));

@@ -166,6 +166,13 @@
         </a>
         <span class="cat-subs" data-subs="business"></span>
       </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=panels">
+          <img src="assets/design-for-an-interior-wall-decoration-of.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name" data-i18n="cat.9">Панели и отделка</span></span>
+        </a>
+        <span class="cat-subs" data-subs="panels"></span>
+      </div>
     </div>
   </section>
 
@@ -365,6 +372,12 @@
         <div class="field">
           <label for="fFile" data-i18n="form.file">Проект или ТЗ <span class="opt" data-i18n="form.opt">необязательно</span></label>
           <input id="fFile" name="project" type="text" data-i18n-ph="form.fileph" placeholder="Ссылка на проект/ТЗ">
+          <input id="fFileUp" name="file" type="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx,.zip,.rar" hidden>
+          <label class="file-btn" for="fFileUp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21.4 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.2-9.19a4 4 0 0 1 5.65 5.66l-9.2 9.19a2 2 0 0 1-2.82-2.83l8.49-8.48"/></svg>
+            <span data-i18n="form.attach">Прикрепить файл</span>
+            <span class="file-name" id="fFileName"></span>
+          </label>
         </div>
         <label class="form-pdn">
           <input type="checkbox" id="fPdn" required>

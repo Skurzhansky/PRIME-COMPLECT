@@ -726,6 +726,15 @@ h1, h2, h3, h4,
 .field input::placeholder,
 .field textarea::placeholder { color: var(--muted-2); }
 
+.file-btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.85rem; color: var(--muted); cursor: pointer;
+  padding: 0.4rem 0; transition: color 0.2s ease;
+}
+.file-btn:hover { color: var(--gold-hi); }
+.file-btn svg { width: 15px; height: 15px; flex: none; }
+.file-name { color: var(--gold-hi); font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 24ch; }
+
 .form-error { font-size: 0.85rem; color: #d98f6a; }
 .form-ok { font-size: 0.9rem; color: var(--gold-hi); }
 

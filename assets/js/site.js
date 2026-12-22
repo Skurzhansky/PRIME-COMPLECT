@@ -123,6 +123,14 @@
       if (errPdn) errPdn.hidden = true;
       ok.hidden = false;
       form.reset();
+      const fn = document.getElementById('fFileName');
+      if (fn) fn.textContent = '';
+    });
+    /* file attach — show chosen name */
+    const fup = document.getElementById('fFileUp');
+    if (fup) fup.addEventListener('change', () => {
+      const fn = document.getElementById('fFileName');
+      if (fn) fn.textContent = fup.files.length ? fup.files[0].name : '';
     });
   }
 })();
