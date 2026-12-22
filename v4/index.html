@@ -245,21 +245,42 @@
     </div>
   </section>
 
-  <!-- Форма -->
-  <section class="sec" id="contact">
-    <div class="cta">
+  <!-- CTA / contact form — same markup as main site -->
+  <section class="cta" id="contact">
+    <div class="cta-in">
       <div class="cta-txt">
-        <h2 class="sec-title" data-i18n="cta.title">Рассчитать комплектацию</h2>
-        <p class="sec-text" data-i18n="cta.text">Пришлите план или список позиций — вернём смету по фабричным ценам и срокам.</p>
+        <h2 class="cta-title" data-i18n="cta.title">Рассчитать стоимость проекта</h2>
+        <p class="cta-text" data-i18n="cta.text">Опишите задачу — менеджер вернётся со сметой и сроками в течение рабочего дня. Даже если проекта ещё нет, поможем понять, с чего начать.</p>
+        <div class="cta-chats">
+          <a class="chatlink" href="#contact" aria-label="Telegram">Telegram</a>
+          <a class="chatlink" href="#contact" aria-label="WhatsApp">WhatsApp</a>
+          <a class="chatlink" href="#contact" aria-label="Max">Max</a>
+        </div>
       </div>
       <form class="cta-form" id="leadForm" novalidate>
-        <input class="fld" type="text" name="name" data-i18n-aria="form.name" placeholder="Ваше имя" aria-label="Ваше имя">
-        <input class="fld" type="text" name="contact" data-i18n-aria="form.contact" placeholder="Телефон или мессенджер" aria-label="Телефон или мессенджер" required>
-        <textarea class="fld" name="comment" rows="3" data-i18n-aria="form.comment" placeholder="Комментарий или ссылка на проект" aria-label="Комментарий"></textarea>
-        <label class="pdn"><input type="checkbox" id="fPdn" required><span data-i18n="form.pdn">Согласен на обработку персональных данных</span></label>
-        <p class="form-msg err" id="formError" hidden data-i18n="form.err">Укажите контакт для связи</p>
-        <p class="form-msg err" id="formPdnError" hidden data-i18n="form.errPdn">Нужно согласие на обработку данных</p>
-        <p class="form-msg ok" id="formOk" hidden data-i18n="form.ok">Заявка отправлена — менеджер свяжется с вами</p>
+        <div class="field">
+          <label for="fName" data-i18n="form.name">Ваше имя</label>
+          <input id="fName" name="name" type="text" autocomplete="name" data-i18n-ph="form.nameph" placeholder="Как к вам обращаться">
+        </div>
+        <div class="field">
+          <label for="fContact" data-i18n="form.contact">Контакт для связи</label>
+          <input id="fContact" name="contact" type="text" autocomplete="tel" data-i18n-ph="form.contactph" placeholder="Телефон, почта или мессенджер" required>
+        </div>
+        <div class="field">
+          <label for="fMsg" data-i18n="form.msg">Сообщение <span class="opt" data-i18n="form.opt">необязательно</span></label>
+          <textarea id="fMsg" name="message" rows="3" data-i18n-ph="form.msgph" placeholder="Комната, стиль, примерный бюджет"></textarea>
+        </div>
+        <div class="field">
+          <label for="fFile" data-i18n="form.file">Проект или ТЗ <span class="opt" data-i18n="form.opt">необязательно</span></label>
+          <input id="fFile" name="project" type="text" data-i18n-ph="form.fileph" placeholder="Ссылка на проект/ТЗ">
+        </div>
+        <label class="form-pdn">
+          <input type="checkbox" id="fPdn" required>
+          <span><span data-i18n="form.pdn">Соглашаюсь с обработкой персональных данных — </span><a href="privacy.html" data-i18n="form.pdnl">политика конфиденциальности</a></span>
+        </label>
+        <p class="form-error" id="formPdnError" role="alert" hidden data-i18n="form.error-pdn">Подтвердите согласие на обработку данных</p>
+        <p class="form-error" id="formError" role="alert" hidden data-i18n="form.error">Укажите, как с вами связаться</p>
+        <p class="form-ok" id="formOk" role="status" hidden data-i18n="form.ok">Заявка отправлена — менеджер свяжется с вами</p>
         <button class="btn" type="submit" data-i18n="form.send">Отправить заявку</button>
       </form>
     </div>
