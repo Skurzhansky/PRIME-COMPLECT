@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru" data-theme="v3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime Complect — каталог мебели (вариант 3)</title>
+<meta name="description" content="Prime Complect — бюро комплектации интерьеров: мебель в стиле Baxter, Minotti, Poliform с контрактных фабрик, экономия 40–60%, ОТК и доставка под ключ — Дубай, Москва, Европа.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=15?v=15">
+<link rel="stylesheet" href="theme.css?v=15">
+<script>window.PC_ASSETS='../assets/';window.PC_PIN_THEME='v3';document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Утилити-бар как у flat-interiors -->
+<div class="vtop">
+  <div class="vtop-in">
+    <nav class="vtop-nav" aria-label="Служебные ссылки">
+      <a href="projects.html" data-i18n="nav.projects">Проекты</a>
+      <a href="brands.html" data-i18n="nav.brands">Бренды</a>
+      <a href="journal.html" data-i18n="nav.journal">Журнал</a>
+      <a href="#contact" data-i18n="nav.contacts">Контакты</a>
+    </nav>
+    <p class="vtop-hubs">Дубай · Москва · Европа</p>
+  </div>
+</div>
+
+<header class="head solid" id="head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Prime Complect">
+      <img class="brand-mark" src="../assets/mark.webp" alt="" width="45" height="47">
+      <span class="brand-name">Prime&nbsp;Complect</span>
+    </a>
+    <a class="fcat" href="catalog.html">
+      <svg width="15" height="11" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><line x1="0" y1="1" x2="16" y2="1"/><line x1="0" y1="6" x2="16" y2="6"/><line x1="0" y1="11" x2="16" y2="11"/></svg>
+      <span data-i18n="nav.catalog">Каталог</span>
+    </a>
+    <nav class="headnav" aria-label="Основная навигация">
+      <a href="catalog.html?all=1" data-i18n="v3.navStock">Мебель в наличии</a>
+      <a href="sale.html" data-i18n="sale.title">Распродажа</a>
+      <a href="#services" data-i18n="svc.title">Услуги</a>
+      <a href="projects.html" data-i18n="nav.projects">Проекты</a>
+    </nav>
+    <div class="headside">
+      <a class="hicon" href="cabinet.html#favs" data-i18n-aria="nav.favs" aria-label="Избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20.3l-1.4-1.3C5.9 14.6 3 12.1 3 8.9 3 6.4 5 4.5 7.4 4.5c1.7 0 3.4.9 4.6 2.4 1.2-1.5 2.9-2.4 4.6-2.4C19 4.5 21 6.4 21 8.9c0 3.2-2.9 5.7-7.6 10.1L12 20.3z"/></svg></a>
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="hsign" href="cabinet.html" data-i18n="nav.login">Войти</a>
+      <button class="burger" id="burger" type="button" aria-label="Меню"><span></span><span></span></button>
+    </div>
+  </div>
+  <!-- Рубрики-чипы под шапкой, как у flat -->
+  <div class="vchips" aria-label="Разделы каталога">
+    <a href="catalog.html?cat=living">Диваны и кресла</a>
+    <a href="catalog.html?cat=dining">Столы и стулья</a>
+    <a href="catalog.html?cat=bedroom">Мебель для спальни</a>
+    <a href="catalog.html?cat=closet">Шкафы и гардеробные</a>
+    <a href="catalog.html?cat=light">Освещение</a>
+    <a href="catalog.html?cat=bath">Ванная комната</a>
+    <a href="catalog.html?cat=kitchen">Кухни</a>
+    <a href="catalog.html?cat=business">Мебель для бизнеса</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Широкий баннер со снегом — как hero flat-interiors -->
+  <section class="vhero">
+    <img class="vhero-img" src="../assets/snow-house.webp" alt="Дом в снегу с тёплым светом окон" fetchpriority="high">
+    <div class="vhero-veil" aria-hidden="true"></div>
+    <div class="vhero-in">
+      <h1 class="vhero-title" data-i18n="hero.title">Интерьеры уровня премиальных брендов</h1>
+      <p class="vhero-note" data-i18n="hero.note">Позиции каталога — фабричные аналоги и исполнение по референсу; не являются продукцией упомянутых марок.</p>
+      <a class="vhero-cta" href="catalog.html" data-i18n="v3.heroCta">Перейти в каталог</a>
+    </div>
+  </section>
+
+  <!-- Каталог-дерево: категория + список подразделов, как у flat -->
+  <section class="sec lt" id="catalog">
+    <div class="sec-head">
+      <h2 class="sec-title" data-i18n="cat.title">Каталог по помещениям</h2>
+      <p class="sec-text" data-i18n="cat.text">Мебель, свет, панели и декор — «в стиле брендов», под заказ и в наличии. Каждую позицию считаем под ваш проект.</p>
+    </div>
+    <div class="ctree">
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=living">
+          <img src="../assets/cat-living.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name">Диваны и кресла</span></span>
+        </a>
+        <span class="cat-subs" data-subs="living"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=dining">
+          <img src="../assets/cat-dining.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name">Столы и стулья</span></span>
+        </a>
+        <span class="cat-subs" data-subs="dining"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=bedroom">
+          <img src="../assets/cat-bedroom.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name">Кровати и спальня</span></span>
+        </a>
+        <span class="cat-subs" data-subs="bedroom"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=closet">
+          <img src="../assets/cat-closet.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name">Шкафы и гардеробные</span></span>
+        </a>
+        <span class="cat-subs" data-subs="closet"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=light">
+          <img src="../assets/cat-light.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name">Освещение и декор</span></span>
+        </a>
+        <span class="cat-subs" data-subs="light"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=bath">
+          <img src="../assets/cat-bath.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name">Ванная комната</span></span>
+        </a>
+        <span class="cat-subs" data-subs="bath"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=kitchen">
+          <img src="../assets/cat-kitchen.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name">Кухни</span></span>
+        </a>
+        <span class="cat-subs" data-subs="kitchen"></span>
+      </div>
+      <div class="cat">
+        <a class="cat-img" href="catalog.html?cat=business">
+          <img src="../assets/cat-office.webp" alt="" loading="lazy" decoding="async">
+          <span class="cat-label"><span class="cat-name">Мебель для бизнеса</span></span>
+        </a>
+        <span class="cat-subs" data-subs="business"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section class="sec sec-alt" id="services">
+    <div class="sec-head">
+      <h2 class="sec-title" data-i18n="svc.title">Услуги</h2>
+    </div>
+    <div class="svcs">
+      <a class="svccard" href="services/tury.html">
+        <img src="../assets/svc-tury-2.webp" alt="" loading="lazy" decoding="async">
+        <span class="svccard-label">
+          <span class="svccard-name" data-i18n="svc.1n">Туры на фабрики</span>
+          <span class="svccard-sub" data-i18n="svc.1s">фабрики и шоурумы с менеджером</span>
+        </span>
+      </a>
+      <a class="svccard" href="services/dizayn.html">
+        <img src="../assets/svc-dizayn-3.webp" alt="" loading="lazy" decoding="async">
+        <span class="svccard-label">
+          <span class="svccard-name" data-i18n="svc.2n">Дизайн-проект и 3D-визуализация</span>
+          <span class="svccard-sub" data-i18n="svc.2s">рендеры и смета комплектации</span>
+        </span>
+      </a>
+      <a class="svccard" href="services/biznes.html">
+        <img src="../assets/svc-biznes.webp" alt="" loading="lazy" decoding="async">
+        <span class="svccard-label">
+          <span class="svccard-name" data-i18n="svc.3n">Комплектация для бизнеса</span>
+          <span class="svccard-sub" data-i18n="svc.3s">отели, рестораны, офисы</span>
+        </span>
+      </a>
+      <a class="svccard" href="services/logistika.html">
+        <img src="../assets/svc-logistika.webp" alt="" loading="lazy" decoding="async">
+        <span class="svccard-label">
+          <span class="svccard-name" data-i18n="svc.4n">Логистика и белая сборка</span>
+          <span class="svccard-sub" data-i18n="svc.4s">таможня, доставка, монтаж</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Как мы работаем -->
+  <section class="sec lt" id="process">
+    <div class="sec-head">
+      <h2 class="sec-title" data-i18n="proc.title">Как мы работаем</h2>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <p class="step-name" data-i18n="proc.1n">Подбор и спецификация</p>
+        <p class="step-text" data-i18n="proc.1t">Составляем список позиций по вашему проекту: размеры, ткани, отделки, цены. Смета — бесплатно.</p>
+        <p class="step-tag" data-i18n="proc.d1">1–2 дня</p>
+      </li>
+      <li class="step">
+        <p class="step-name" data-i18n="proc.2n">Договор и запуск</p>
+        <p class="step-text" data-i18n="proc.2t">Фиксируем стоимость и сроки в договоре. После депозита 50% фабрика запускает производство.</p>
+        <p class="step-tag" data-i18n="proc.d2">1 неделя</p>
+      </li>
+      <li class="step">
+        <p class="step-name" data-i18n="proc.3n">Производство и контроль</p>
+        <p class="step-text" data-i18n="proc.3t">Около двух месяцев. Инспектор проверяет каждое изделие и присылает фото- и видеоотчёт.</p>
+        <p class="step-tag" data-i18n="proc.d3">около 2 месяцев</p>
+      </li>
+      <li class="step">
+        <p class="step-name" data-i18n="proc.4n">Доставка и сборка</p>
+        <p class="step-text" data-i18n="proc.4t">Таможня и доставка — 3–4 недели. Собираем, расставляем, убираем упаковку.</p>
+        <p class="step-tag" data-i18n="proc.d4">3–4 недели</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Форма -->
+  <section class="sec" id="contact">
+    <div class="cta">
+      <div class="cta-txt">
+        <h2 class="sec-title" data-i18n="cta.title">Рассчитать комплектацию</h2>
+        <p class="sec-text" data-i18n="cta.text">Пришлите план или список позиций — вернём смету по фабричным ценам и срокам.</p>
+      </div>
+      <form class="cta-form" id="leadForm" novalidate>
+        <input class="fld" type="text" name="name" data-i18n-aria="form.name" placeholder="Ваше имя" aria-label="Ваше имя">
+        <input class="fld" type="text" name="contact" data-i18n-aria="form.contact" placeholder="Телефон или мессенджер" aria-label="Телефон или мессенджер" required>
+        <textarea class="fld" name="comment" rows="3" data-i18n-aria="form.comment" placeholder="Комментарий или ссылка на проект" aria-label="Комментарий"></textarea>
+        <label class="pdn"><input type="checkbox" id="fPdn" required><span data-i18n="form.pdn">Согласен на обработку персональных данных</span></label>
+        <p class="form-msg err" id="formError" hidden data-i18n="form.err">Укажите контакт для связи</p>
+        <p class="form-msg err" id="formPdnError" hidden data-i18n="form.errPdn">Нужно согласие на обработку данных</p>
+        <p class="form-msg ok" id="formOk" hidden data-i18n="form.ok">Заявка отправлена — менеджер свяжется с вами</p>
+        <button class="btn" type="submit" data-i18n="form.send">Отправить заявку</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <img src="../assets/logo-block.webp" alt="Prime Complect" class="foot-mark">
+      <p class="foot-tag" data-i18n="foot.tag">Бюро комплектации интерьеров под ключ</p>
+      <p class="foot-hub">Дубай · Москва · Европа</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h" data-i18n="foot.nav">Разделы</p>
+      <a href="catalog.html" data-i18n="nav.catalog">Каталог</a>
+      <a href="projects.html" data-i18n="nav.projects">Проекты</a>
+      <a href="brands.html" data-i18n="nav.brands">Бренды</a>
+      <a href="journal.html" data-i18n="nav.journal">Журнал</a>
+      <a href="sale.html" data-i18n="sale.title">Распродажа</a>
+      <a href="privacy.html" data-i18n="form.pdnl">Конфиденциальность</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h" data-i18n="foot.cab">Кабинет</p>
+      <a href="cabinet.html" data-i18n="nav.login">Войти</a>
+      <a href="cabinet.html#orders" data-i18n="cab.orders">Заказы</a>
+      <a href="cabinet.html#favs" data-i18n="nav.favs">Избранное</a>
+      <a href="cabinet.html#msgs" data-i18n="nav.msgs">Сообщения</a>
+    </div>
+    <div class="foot-col foot-soc">
+      <p class="foot-h" data-i18n="foot.soc">Мы в социальных сетях</p>
+      <div class="soc-row">
+        <a class="soc" href="#" aria-label="VK"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 18.5c-5.8 0-9.1-3.9-9.2-10.5h2.9c.1 4.8 2.2 6.9 3.9 7.3V8h2.7v4.2c1.7-.2 3.4-2.1 4-4.2h2.7a7.6 7.6 0 0 1-3.5 5 8 8 0 0 1 4.1 5.5h-3c-.5-1.5-1.6-2.7-3.3-3.6v3.6z"/></svg></a>
+        <a class="soc" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M22 3.5 2.5 11.4l5.4 1.9 2.1 6.7 3-4.6 5.2 3.8z"/><path d="M7.9 13.3 22 3.5l-8.2 10.1"/></svg></a>
+        <a class="soc" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <p class="foot-line" data-i18n="foot.line">© Prime Complect — комплектация интерьеров под ключ</p>
+</footer>
+
+<div class="fab" id="fab">
+  <div class="fab-panel" id="fabPanel" hidden>
+    <a class="fab-row" href="https://t.me/prime_complect" target="_blank" rel="noopener">Telegram</a>
+    <a class="fab-row" href="index.html#contact" data-i18n="fab.form">Оставить заявку</a>
+  </div>
+  <button class="fab-btn" id="fabBtn" type="button" aria-expanded="false" aria-controls="fabPanel">
+    <svg class="fab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6.5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H9.4L5 20v-3.2A3 3 0 0 1 4 14.2z"/><line x1="8" y1="9.5" x2="16" y2="9.5"/><line x1="8" y1="13" x2="13.5" y2="13"/></svg>
+    <span data-i18n="fab.label">Написать нам</span>
+  </button>
+</div>
+
+<script src="../assets/js/i18n.js?v=15?v=15"></script>
+<script src="../assets/js/products.js?v=15?v=15"></script>
+<script src="../assets/js/site.js?v=15?v=15"></script>
+</body>
+</html>

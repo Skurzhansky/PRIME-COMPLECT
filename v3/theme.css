@@ -1,0 +1,117 @@
+/* v3 — flat-interiors structure copy: white surfaces, own layout.
+   Loaded only inside /v3/ — cannot affect variants 1/2. */
+
+:root, .lt {
+  --bg: #ffffff;
+  --bg-soft: #ffffff;
+  --panel: #ffffff;
+  --line: rgba(40, 40, 36, 0.18);
+  --line-soft: rgba(40, 40, 36, 0.09);
+  --muted: #63615b;
+  --muted-2: #8b8a83;
+}
+
+/* ---------- topbar ---------- */
+.vtop { background: #fff; }
+.vtop-in {
+  max-width: 1280px; margin: 0 auto; padding: 0.45rem 1.5rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.vtop-nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+.vtop-nav a {
+  font-size: 0.78rem; color: var(--muted); letter-spacing: 0.02em;
+  transition: color 0.2s ease;
+}
+.vtop-nav a:hover { color: var(--gold-hi); }
+.vtop-hubs { margin: 0; font-size: 0.78rem; color: var(--muted-2); white-space: nowrap; }
+
+/* ---------- header adaptations ---------- */
+.head { position: sticky; top: 0; z-index: 60; }
+.head.solid { background: rgba(255, 255, 255, 0.92); }
+.head-in { flex-wrap: wrap; }
+.fcat {
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  padding: 0.55rem 1.15rem;
+  font: 600 0.8rem/1.2 'Manrope', sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--gold-hi); border: 1px solid var(--gold); border-radius: var(--r-sm, 8px);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.fcat:hover { background: var(--gold); color: #fff; }
+.fcat svg { flex: none; }
+.headnav a { font-size: 0.8rem; }
+
+/* ---------- category chips under header ---------- */
+.vchips {
+  max-width: 1280px; margin: 0 auto; padding: 0.55rem 1.5rem 0.7rem;
+  display: flex; gap: 0.4rem 1.3rem; flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.92);
+}
+.vchips a {
+  font-size: 0.8rem; color: var(--muted); white-space: nowrap;
+  transition: color 0.2s ease;
+}
+.vchips a:hover { color: var(--gold-hi); }
+
+/* ---------- wide snow banner ---------- */
+.vhero { position: relative; }
+.vhero-img {
+  display: block; width: 100%; height: min(62vh, 560px);
+  object-fit: cover; object-position: center 62%;
+}
+.vhero-veil {
+  position: absolute; inset: 0;
+  background: rgba(255, 255, 255, 0.55); /* taste-skill-ignore — airy white veil */
+}
+.vhero-in {
+  position: absolute; inset: 0;
+  max-width: 1280px; margin: 0 auto; padding: 0 1.5rem;
+  display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 3.2rem;
+}
+.vhero-title {
+  font-family: 'Cormorant Garamond', serif; font-weight: 600;
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem); line-height: 1.08;
+  color: var(--gold-hi); max-width: 21ch; margin: 0 0 0.7rem;
+}
+.vhero-note { max-width: 52ch; color: rgba(43, 36, 23, 0.62); font-size: 0.92rem; margin: 0 0 1.4rem; }
+.vhero-cta {
+  align-self: flex-start;
+  display: inline-block; padding: 0.75rem 1.6rem;
+  font: 600 0.8rem/1 'Manrope', sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+  color: #fff; background: var(--gold); border-radius: var(--r-sm, 8px);
+  transition: background 0.2s ease;
+}
+.vhero-cta:hover { background: var(--gold-hi); }
+
+/* ---------- catalogue tree (flat style) ---------- */
+.ctree {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 2.2rem 2.6rem; max-width: 1280px; margin: 0 auto; padding: 0 1.5rem;
+}
+.ctree .cat { display: grid; grid-template-columns: 190px 1fr; gap: 1.2rem; align-items: start; }
+.ctree .cat-img { aspect-ratio: 4 / 3; }
+.ctree .cat-label { position: static; padding: 0; }
+.ctree .cat-name {
+  display: block; position: static;
+  font: 600 1.05rem/1.25 'Cormorant Garamond', serif;
+  color: var(--text); letter-spacing: 0.01em; margin-top: 0.55rem;
+}
+.ctree .cat-img::after { background: rgba(255, 255, 255, 0.18); }
+.ctree .cat-subs { flex-direction: column; align-items: flex-start; gap: 0.35rem; font-size: 0.88rem; line-height: 1.35; }
+.ctree .cat-subs .cs-sep { display: none; }
+
+/* ---------- misc ---------- */
+.sec-alt { background: #fff; }
+.foot { background: #fff; }
+.fab-btn { background: var(--panel); color: var(--text); border-color: var(--line); }
+
+@media (max-width: 860px) {
+  .ctree { grid-template-columns: 1fr; }
+  .fcat span { display: inline; }
+}
+@media (max-width: 560px) {
+  .vtop-hubs { display: none; }
+  .vchips { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .vchips::-webkit-scrollbar { display: none; }
+  .ctree .cat { grid-template-columns: 1fr; }
+  .vhero-img { height: 52vh; }
+}

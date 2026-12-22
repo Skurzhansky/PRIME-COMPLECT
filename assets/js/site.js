@@ -26,23 +26,29 @@
     const label = (window.PC && PC.t) ? PC.t('vsw.hint') : 'Вариант оформления';
     const vsw = document.createElement('div');
     vsw.className = 'vsw';
-    const defs = [['1', ''], ['2', 'v2'], ['3', null]];
+    const defs = [['1', ''], ['2', 'v2'], ['3', 'v3']];
+    const inVarDir = /\/v\d+\//.test(location.pathname);
     defs.forEach(([n, v]) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'vsw-b';
       b.textContent = n;
       b.setAttribute('aria-label', `${label} ${n}`);
-      if (v === null) { b.disabled = true; b.title = '…'; }
       if (v === curTheme) b.classList.add('on');
       b.addEventListener('click', () => {
-        if (v === null || v === curTheme) return;
+        /* v3 is a separate page — navigate, never theme-toggle */
+        if (v === 'v3') {
+          if (!/\/v3\//.test(location.pathname)) location.href = inVarDir ? '../v3/' : 'v3/';
+          return;
+        }
+        if (inVarDir) { location.href = '../index.html' + (v ? '?theme=' + n : ''); return; }
+        if (v === curTheme) return;
         curTheme = v;
         applyTheme(v);
         localStorage.setItem('pc-theme', v);
         vsw.querySelectorAll('.vsw-b').forEach((x, i) => x.classList.toggle('on', defs[i][1] === v));
         const u = new URL(location.href);
-        v ? u.searchParams.set('theme', '2') : u.searchParams.delete('theme');
+        v ? u.searchParams.set('theme', n) : u.searchParams.delete('theme');
         history.replaceState(null, '', u);
       });
       vsw.appendChild(b);
