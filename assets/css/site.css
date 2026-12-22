@@ -1610,7 +1610,7 @@ html[data-theme="v2"], html[data-theme="v2"] .lt {
   --line-soft: rgba(40, 40, 36, 0.09);
   --muted: #63615b;
   --muted-2: #8b8a83;
-  --grad-photo-hero: sepia(0.15) saturate(1.0) brightness(0.98) contrast(1.0);
+  --grad-photo-hero: none;
 }
 html[data-theme="v2"] .head.solid { background: rgba(255, 255, 255, 0.92); }
 html[data-theme="v2"] .has-hero .head:not(.solid) .headnav a { color: rgba(43, 36, 23, 0.8); }
@@ -1628,10 +1628,9 @@ html[data-theme="v2"] .has-hero .head:not(.solid) .burger span { background: var
 html[data-theme="v2"] .has-hero .head:not(.solid) .burger { border-color: rgba(43, 36, 23, 0.3); }
 html[data-theme="v2"] .hero-bg::after {
   content: "";
-  background:
-    linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.15) 40%, rgba(255,255,255,0.92) 100%), /* taste-skill-ignore — white scrim over photo */
-    linear-gradient(90deg, rgba(255,255,255,0.55) 0%, transparent 60%); /* taste-skill-ignore */
+  background: rgba(255, 255, 255, 0.75); /* taste-skill-ignore — flat white veil over photo */
 }
+html[data-theme="v2"] .hero-rays, html[data-theme="v2"] .hero-dust { display: none; }
 html[data-theme="v2"] .hero-title { color: var(--gold-hi); }
 html[data-theme="v2"] .hero-note { color: rgba(43, 36, 23, 0.55); }
 html[data-theme="v2"] .hero-dots button { background: rgba(43, 36, 23, 0.3); }
