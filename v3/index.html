@@ -327,7 +327,12 @@
   }
   function start() { if (!raf) { last = performance.now(); raf = requestAnimationFrame(tick); } }
   function stop() { cancelAnimationFrame(raf); raf = 0; }
-  size(); spawn(); start();
+  function init() {
+    size();
+    if (w > 0) { spawn(); if (!raf) tick(performance.now()); }
+  }
+  init();
+  if (!w) addEventListener('load', init, { once: true });
   addEventListener('resize', function () { size(); spawn(); });
   document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
 })();
