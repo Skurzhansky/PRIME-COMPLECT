@@ -87,9 +87,9 @@
 
   /* ---------- entrance reveals ---------- */
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const targets = document.querySelectorAll(
+  const targets = [...document.querySelectorAll(
     '.cat, .adv-item, .svccard, .step, .rev, .sec-head, .brand-ph, .brand-txt, .cta-txt, .cta-form'
-  );
+  )];
   if (!reduced && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver(entries => {
       entries.forEach(e => {
@@ -102,6 +102,20 @@
       if (siblings > 1) el.style.transitionDelay = (idx % 4) * 0.07 + 's';
       io.observe(el);
     });
+    /* IO callbacks are suspended in hidden/background tabs — guarantee visible
+       content can never stay stuck at opacity:0 */
+    const revealNow = () => {
+      targets.forEach(el => {
+        if (el.classList.contains('in')) return;
+        const r = el.getBoundingClientRect();
+        if (r.top < innerHeight * 0.96 && r.bottom > 0) el.classList.add('in');
+      });
+    };
+    addEventListener('scroll', revealNow, { passive: true });
+    addEventListener('resize', revealNow);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) revealNow(); });
+    setTimeout(revealNow, 200);
+    setTimeout(revealNow, 1600);
   } else {
     targets.forEach(el => el.classList.add('in'));
   }
