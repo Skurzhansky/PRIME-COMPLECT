@@ -1,41 +1,49 @@
 /* Prime Complect — catalogue data (demo catalogue, structure mirrors globus.world/store) */
 window.PC_CATS = [
   { id: 'living',   ru: 'Диваны и кресла',    en: 'Sofas & armchairs',   img: 'cat-living.webp',
+    links: [ ['sofas','Диваны для гостиной','Living room sofas'], ['chairs','Дизайнерские кресла','Designer armchairs'], ['chairs','Кресла для отдыха','Lounge chairs'], ['benches','Скамьи и банкетки','Benches & banquettes'] ],
     groups: [
       { ru: 'Диваны и кушетки', en: 'Sofas & daybeds', subs: [ ['sofas','Диваны прямые','Straight sofas'], ['corner','Диваны угловые','Corner sofas'], ['modular','Диваны модульные','Modular sofas'] ] },
       { ru: 'Кресла и пуфы', en: 'Armchairs & poufs', subs: [ ['chairs','Кресла','Armchairs'], ['poufs','Пуфы','Poufs'], ['benches','Банкетки','Benches'] ] },
     ] },
   { id: 'bedroom',  ru: 'Кровати и спальня',  en: 'Beds & bedroom',      img: 'cat-bedroom.webp',
+    links: [ ['beds','Мягкие кровати','Upholstered beds'], ['dressers','Прикроватные тумбы','Nightstands'], ['dressers','Комоды в спальню','Bedroom dressers'], ['benches','Банкетки в спальню','Bedroom benches'] ],
     groups: [
       { ru: 'Кровати', en: 'Beds', subs: [ ['beds','Кровати','Beds'] ] },
       { ru: 'Хранение и банкетки', en: 'Storage & benches', subs: [ ['dressers','Комоды и тумбы','Dressers & nightstands'], ['benches','Банкетки','Benches'] ] },
     ] },
   { id: 'closet',   ru: 'Шкафы и хранение',   en: 'Wardrobes & storage', img: 'cat-closet.webp',
+    links: [ ['wardrobes','Распашные шкафы','Hinged wardrobes'], ['wardrobes','Платяные шкафы','Clothes wardrobes'], ['libraries','Стеллажи и библиотеки','Shelving & bookcases'], ['systems','Гардеробные комнаты','Walk-in closets'] ],
     groups: [
       { ru: 'Системы хранения', en: 'Storage systems', subs: [ ['systems','Системы хранения','Storage systems'], ['wardrobes','Шкафы','Wardrobes'] ] },
       { ru: 'Библиотеки', en: 'Bookcases', subs: [ ['libraries','Библиотеки','Bookcases'] ] },
     ] },
   { id: 'dining',   ru: 'Столы и стулья',     en: 'Tables & chairs',     img: 'cat-dining.webp',
+    links: [ ['tables','Журнальные столики','Coffee tables'], ['tables','Столы для кухни','Kitchen tables'], ['chairs-d','Обеденные стулья','Dining chairs'], ['sideboards','Консоли','Consoles'], ['chairs-d','Стулья для ресторана','Restaurant chairs'] ],
     groups: [
       { ru: 'Столы', en: 'Tables', subs: [ ['tables','Обеденные столы','Dining tables'] ] },
       { ru: 'Стулья и буфеты', en: 'Chairs & sideboards', subs: [ ['chairs-d','Стулья','Chairs'], ['sideboards','Буфеты и консоли','Sideboards & consoles'] ] },
     ] },
   { id: 'light',    ru: 'Освещение и декор',  en: 'Lighting & decor',    img: 'cat-light.webp',
+    links: [ ['lamps','Настольные лампы','Table lamps'], ['lamps','Торшеры','Floor lamps'], ['sconces','Настенные светильники','Wall lights'], ['decor','Декоративные предметы','Decorative objects'], ['chandeliers','Подвесные светильники','Pendant lights'] ],
     groups: [
       { ru: 'Освещение', en: 'Lighting', subs: [ ['chandeliers','Люстры','Chandeliers'], ['sconces','Бра','Wall lights'], ['lamps','Торшеры и лампы','Floor & table lamps'] ] },
       { ru: 'Декор', en: 'Decor', subs: [ ['decor','Декор','Decor'] ] },
     ] },
   { id: 'bath',     ru: 'Ванная комната',     en: 'Bathroom',            img: 'cat-bath.webp',
+    links: [ ['vanities','Тумбы под раковину','Vanity cabinets'], ['fixtures','Смесители','Taps & mixers'], ['mirrors','Зеркала в ванную','Bathroom mirrors'] ],
     groups: [
       { ru: 'Мебель', en: 'Furniture', subs: [ ['vanities','Мебель для ванной','Vanity units'], ['mirrors','Зеркала','Mirrors'] ] },
       { ru: 'Сантехника', en: 'Fixtures', subs: [ ['fixtures','Сантехника','Fixtures'] ] },
     ] },
   { id: 'kitchen',  ru: 'Кухни',              en: 'Kitchens',            img: 'cat-kitchen.webp',
+    links: [ ['sets','Модульные кухни','Modular kitchens'], ['barstools','Барные табуреты','Bar stools'], ['islands','Кухонные острова','Kitchen islands'] ],
     groups: [
       { ru: 'Гарнитуры', en: 'Kitchen sets', subs: [ ['sets','Кухонные гарнитуры','Kitchen sets'], ['islands','Острова','Islands'] ] },
       { ru: 'Стулья', en: 'Stools', subs: [ ['barstools','Барные стулья','Bar stools'] ] },
     ] },
   { id: 'business', ru: 'Мебель для бизнеса', en: 'Contract furniture',  img: 'cat-office.webp',
+    links: [ ['restaurant','Мебель для кафе','Café furniture'], ['lobby','Мебель для гостиниц','Hotel furniture'], ['office','Рабочие кабинеты','Work offices'] ],
     groups: [
       { ru: 'Проекты', en: 'Projects', subs: [ ['lobby','Лобби и ресепшн','Lobby & reception'], ['restaurant','Рестораны','Restaurants'], ['office','Офисы','Offices'] ] },
     ] },

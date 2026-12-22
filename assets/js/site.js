@@ -254,6 +254,8 @@
       const c = PC_CATS.find(x => x.id === el.dataset.subs);
       if (!c) return;
       const subs = c.groups.flatMap(g => g.subs);
+      /* flat-style dense link lists — only inside the .ctree trees (v3/v4) */
+      if (el.closest('.ctree')) subs.push(...(c.links || []));
       el.innerHTML = subs
         .map(s => `<a href="catalog.html?cat=${c.id}&sub=${s[0]}">${l === 'en' ? s[2] : s[1]}</a>`)
         .join('<span class="cs-sep">·</span>');
