@@ -1626,6 +1626,12 @@ html[data-theme="v2"] .has-hero .head:not(.solid) .vsw-b:hover,
 html[data-theme="v2"] .has-hero .head:not(.solid) .vsw-b.on { border-color: var(--gold); color: var(--gold-hi); }
 html[data-theme="v2"] .has-hero .head:not(.solid) .burger span { background: var(--gold); }
 html[data-theme="v2"] .has-hero .head:not(.solid) .burger { border-color: rgba(43, 36, 23, 0.3); }
+html[data-theme="v2"] .hero-bg::after {
+  content: "";
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.15) 40%, rgba(255,255,255,0.92) 100%), /* taste-skill-ignore — white scrim over photo */
+    linear-gradient(90deg, rgba(255,255,255,0.55) 0%, transparent 60%); /* taste-skill-ignore */
+}
 html[data-theme="v2"] .hero-title { color: var(--gold-hi); }
 html[data-theme="v2"] .hero-note { color: rgba(43, 36, 23, 0.55); }
 html[data-theme="v2"] .hero-dots button { background: rgba(43, 36, 23, 0.3); }
