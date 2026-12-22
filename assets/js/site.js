@@ -7,9 +7,18 @@
   const tq = new URLSearchParams(location.search).get('theme');
   let curTheme = tq && THEME_KEYS[tq] !== undefined ? THEME_KEYS[tq]
     : (localStorage.getItem('pc-theme') || '');
+  /* variant 2 uses a brighter slide set */
+  const V2_HERO = ['svc-biznes.webp', 'prod-10.webp', 'cat-terrace.webp', 'prod-3.webp', 'svc-tury-2.webp'];
+  const heroImgs = document.querySelectorAll('.hs');
+  heroImgs.forEach(im => { im.dataset.v1 = im.getAttribute('src'); });
   const applyTheme = v => {
     if (v) document.documentElement.dataset.theme = v;
     else document.documentElement.removeAttribute('data-theme');
+    heroImgs.forEach((im, i) => {
+      const base = im.dataset.v1;
+      const prefix = base.slice(0, base.lastIndexOf('/') + 1);
+      im.src = (v === 'v2' && V2_HERO[i]) ? prefix + V2_HERO[i] : base;
+    });
   };
   applyTheme(curTheme);
   const headside = document.querySelector('.headside');

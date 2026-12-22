@@ -1610,6 +1610,7 @@ html[data-theme="v2"], html[data-theme="v2"] .lt {
   --line-soft: rgba(40, 40, 36, 0.09);
   --muted: #63615b;
   --muted-2: #8b8a83;
+  --grad-photo-hero: sepia(0.3) saturate(1.0) brightness(0.55) contrast(1.0);
 }
 html[data-theme="v2"] .head.solid { background: rgba(255, 255, 255, 0.92); }
 html[data-theme="v2"] .cab-top { background: rgba(255, 255, 255, 0.97); }
