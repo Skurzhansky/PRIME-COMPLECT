@@ -351,22 +351,22 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
   function spawn() {
-    var n = Math.max(90, Math.round(w * h / 6200));
+    var n = Math.max(140, Math.round(w * h / 4200));
     flakes = [];
     for (var i = 0; i < n; i++) flakes.push({
       x: Math.random() * w, y: Math.random() * h,
-      r: 1.6 + Math.random() * 3.6,
-      v: 30 + Math.random() * 55,
-      sw: 6 + Math.random() * 20,
+      r: 0.8 + Math.random() * 1.9,
+      v: 26 + Math.random() * 42,
+      sw: 5 + Math.random() * 16,
       swT: 2400 + Math.random() * 4200,
       ph: Math.random() * 6.28,
-      a: 0.65 + Math.random() * 0.35
+      a: 0.55 + Math.random() * 0.4
     });
   }
   function tick(t) {
     var dt = Math.min((t - last) / 1000, 0.05) || 0.016; last = t;
     ctx.clearRect(0, 0, w, h);
-    ctx.shadowColor = 'rgba(80,100,135,0.6)'; ctx.shadowBlur = 2;
+    ctx.shadowColor = 'rgba(80,100,135,0.45)'; ctx.shadowBlur = 1.5;
     for (var i = 0; i < flakes.length; i++) {
       var f = flakes[i];
       f.y += f.v * dt;
@@ -388,7 +388,8 @@
   }
   init();
   if (!w) addEventListener('load', init, { once: true });
-  addEventListener('resize', function () { size(); spawn(); });
+  if (window.ResizeObserver) new ResizeObserver(function () { size(); spawn(); }).observe(cv);
+  else addEventListener('resize', function () { size(); spawn(); });
   document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
 })();
 </script>
