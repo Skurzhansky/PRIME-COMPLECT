@@ -737,7 +737,8 @@
   };
 
   const LANG_KEY = 'pc-lang';
-  let lang = localStorage.getItem(LANG_KEY) || 'ru';
+  let lang = 'ru';
+  try { lang = localStorage.getItem(LANG_KEY) || 'ru'; } catch (e) { }
   if (!dict[lang]) lang = 'ru';
 
   function t(key) {
@@ -765,7 +766,7 @@
   window.PC = {
     get lang() { return lang; },
     t,
-    setLang(l) { if (dict[l]) { lang = l; localStorage.setItem(LANG_KEY, l); apply(); } },
+    setLang(l) { if (dict[l]) { lang = l; try { localStorage.setItem(LANG_KEY, l); } catch (e) { } apply(); } },
     toggle() { window.PC.setLang(lang === 'ru' ? 'en' : 'ru'); }
   };
 

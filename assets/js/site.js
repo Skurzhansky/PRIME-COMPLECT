@@ -3,11 +3,15 @@
   'use strict';
 
   /* ---------- theme variant switcher (1/2/3 in header) ---------- */
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) { } }
+  };
   const THEME_KEYS = { '1': '', '2': 'v2', '3': 'v3' };
   const tq = new URLSearchParams(location.search).get('theme');
   let curTheme = window.PC_PIN_THEME !== undefined ? window.PC_PIN_THEME
     : (tq && THEME_KEYS[tq] !== undefined ? THEME_KEYS[tq]
-    : (localStorage.getItem('pc-theme') || ''));
+    : (store.get('pc-theme') || ''));
   /* theme-specific slide sets */
   const THEME_HERO = {
     v2: ['svc-biznes.webp', 'prod-10.webp', 'cat-terrace.webp', 'prod-3.webp', 'svc-tury-2.webp'],
@@ -32,7 +36,7 @@
       else catalogSec.before(advSec);
     }
   };
-  applyTheme(curTheme);
+  try { applyTheme(curTheme); } catch (e) { }
   const headside = document.querySelector('.headside');
   if (headside) {
     const label = (window.PC && PC.t) ? PC.t('vsw.hint') : 'Вариант оформления';
@@ -51,11 +55,11 @@
         if (v === null || v === curTheme) return;
         curTheme = v;
         applyTheme(v);
-        localStorage.setItem('pc-theme', v);
+        store.set('pc-theme', v);
         vsw.querySelectorAll('.vsw-b').forEach((x, i) => x.classList.toggle('on', defs[i][1] === v));
         const u = new URL(location.href);
-        v ? u.searchParams.set('theme', '2') : u.searchParams.delete('theme');
-        history.replaceState(null, '', u);
+        v ? u.searchParams.set('theme', n) : u.searchParams.delete('theme');
+        try { history.replaceState(null, '', u); } catch (e) { }
       });
       vsw.appendChild(b);
     });
@@ -130,6 +134,7 @@
       form.reset();
     });
   }
+  window.__pcReady = true;
 })();
 
 /* ---------- floating contact widget ---------- */
