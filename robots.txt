@@ -5,5 +5,6 @@ Disallow: /rooms/
 Disallow: /v1/
 Disallow: /v2/
 Disallow: /v3/
+Disallow: /v4/
 
 Sitemap: https://skurzhansky.github.io/PRIME-COMPLECT/sitemap.xml

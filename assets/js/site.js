@@ -5,7 +5,8 @@
   /* ---------- theme variant switcher (1/2/3 in header) ---------- */
   const THEME_KEYS = { '1': '', '2': 'v2' };
   const tq = new URLSearchParams(location.search).get('theme');
-  let curTheme = tq && THEME_KEYS[tq] !== undefined ? THEME_KEYS[tq]
+  let curTheme = window.PC_PIN_THEME !== undefined ? window.PC_PIN_THEME
+    : tq && THEME_KEYS[tq] !== undefined ? THEME_KEYS[tq]
     : (localStorage.getItem('pc-theme') || '');
   /* variant 2 uses a brighter slide set */
   const V2_HERO = ['svc-biznes.webp', 'prod-10.webp', 'cat-terrace.webp', 'prod-3.webp', 'svc-tury-2.webp'];
@@ -26,7 +27,7 @@
     const label = (window.PC && PC.t) ? PC.t('vsw.hint') : 'Вариант оформления';
     const vsw = document.createElement('div');
     vsw.className = 'vsw';
-    const defs = [['1', ''], ['2', 'v2'], ['3', 'v3']];
+    const defs = [['1', ''], ['2', 'v2'], ['3', 'v3'], ['4', 'v4']];
     const inVarDir = /\/v\d+\//.test(location.pathname);
     defs.forEach(([n, v]) => {
       const b = document.createElement('button');
@@ -36,9 +37,9 @@
       b.setAttribute('aria-label', `${label} ${n}`);
       if (v === curTheme) b.classList.add('on');
       b.addEventListener('click', () => {
-        /* v3 is a separate page — navigate, never theme-toggle */
-        if (v === 'v3') {
-          if (!/\/v3\//.test(location.pathname)) location.href = inVarDir ? '../v3/' : 'v3/';
+        /* v3/v4 are separate pages — navigate, never theme-toggle */
+        if (v === 'v3' || v === 'v4') {
+          if (!new RegExp('/' + v + '/').test(location.pathname)) location.href = inVarDir ? '../' + v + '/' : v + '/';
           return;
         }
         if (inVarDir) { location.href = '../index.html' + (v ? '?theme=' + n : ''); return; }
